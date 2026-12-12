@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-16",
+  "updated_at": "2026-12-12",
   "description": "Research checkpoint for the accelerated season-verification pass. Entries record reviewed results only; absence does not imply that a record cannot be confirmed. Season evidence does not establish wagering eligibility or refresh event feeds.",
   "baseline_commit": "b42282744cdc9f08bd864d9bc6774f24f734ad5f",
   "baseline_dated_records": 317,
@@ -21,10 +21,10 @@
     "reviewed_count": 735,
     "pending_count": 1,
     "canonical_key_sha256": "0632273fc62a11e98850a56c1651dbb27e6b72e06c67dab099abeea3e46aad13",
-    "reconciled_at": "2026-11-16",
+    "reconciled_at": "2026-12-12",
     "status_counts": {
-      "awaiting-published-dates": 251,
-      "verified-complete": 323,
+      "awaiting-published-dates": 247,
+      "verified-complete": 327,
       "manual-verification-needed": 47,
       "source-access-held": 48,
       "not-scheduled": 10,
@@ -34,7 +34,7 @@
       "not-yet-reviewed": 1
     },
     "first_pass_complete": false,
-    "meaning": "735 prior keys retain their reviewed dispositions; the newly approved WTA 125 identity is pending season review.",
+    "meaning": "735 reviewed identities; WTA 125 season review pending. December 12 follow-up completes four windows and preserves three partial windows.",
     "saved_source_presentation": {
       "as_of": "2026-11-16",
       "dated": 327,
@@ -48,7 +48,7 @@
     },
     "triggered_rechecks": 0,
     "latest_follow_up_commit_base": "4aa75ca521b554268dc5ea51bc1b3e3ff3b167d6",
-    "post_first_pass_triggered_rechecks": 16
+    "post_first_pass_triggered_rechecks": 23
   },
   "records": [
     {
@@ -2333,34 +2333,64 @@
       "sport": "Soccer",
       "country": "Colombia",
       "catalog_event": "Primera A | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-03",
-      "official_url": "https://dimayor.com.co/wp-content/uploads/2026/01/PROGRAMACION-LIGA-BETPLAY-DIMAYOR-I-2026-FECHA-1-19-10-_compressed.pdf",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-12",
+      "official_url": "https://www.dimayor.com.co/2026/12/10/programacion-de-la-final-de-la-liga-betplay-dimayor-ll-2026/",
       "evidence_urls": [
         "https://dimayor.com.co/wp-content/uploads/2026/01/PROGRAMACION-LIGA-BETPLAY-DIMAYOR-I-2026-FECHA-1-19-10-_compressed.pdf",
         "https://dimayor.com.co/wp-content/uploads/2026/04/CALENDARIO-Segundo-Semestre-2026-V1-2.pdf",
-        "https://dimayor.com.co/2026/09/04/confirmacion-de-la-programacion-de-la-liga-betplay-dimayor-ll-2026/"
+        "https://dimayor.com.co/2026/09/04/confirmacion-de-la-programacion-de-la-liga-betplay-dimayor-ll-2026/",
+        "https://www.dimayor.com.co/2026/12/10/programacion-de-la-final-de-la-liga-betplay-dimayor-ll-2026/",
+        "https://dimayor.com.co/wp-content/uploads/2026/12/PROG-CUAD-LIGA-BETPLAY-DIMAYOR-II-2026-V65.pdf"
       ],
-      "finding": "2026 annual men's Primera A scope begins January 16 in Liga I. The later Liga II rescheduling announcement prevents treating the early second-semester calendar as a verified final endpoint. Full Liga II final return date remains unverified; no-proposition restriction remains.",
-      "missing_fact": "Exact Liga II championship final return date after the 2026 rescheduling.",
-      "next_action": "Recheck the official organizer's updated fixture notices for the missing endpoint; do not infer it from regular-season or phase dates."
+      "finding": "December 10 official Liga II final notice and attached V65 schedule explicitly fix the return leg for December 16, 2026. Annual scope retains January 16 Liga I opening. No-proposition restriction remains.",
+      "missing_fact": "",
+      "next_action": "Monitor only material official revisions; retain approval, age and source safeguards.",
+      "previous_verification": {
+        "status": "awaiting-published-dates",
+        "season_start_date": null,
+        "season_end_date": null,
+        "finding": "2026 annual men's Primera A scope begins January 16 in Liga I. The later Liga II rescheduling announcement prevents treating the early second-semester calendar as a verified final endpoint. Full Liga II final return date remains unverified; no-proposition restriction remains.",
+        "missing_fact": "Exact Liga II championship final return date after the 2026 rescheduling."
+      },
+      "evidence_verified_at": "2026-12-12",
+      "season_edition": "2026 annual Primera A; Liga II final",
+      "season_start_date": "2026-01-16",
+      "season_end_date": "2026-12-16",
+      "endpoint_type": "Scheduled championship final return leg",
+      "progress_kind": "newly-resolved-calendar"
     },
     {
       "key": "soccer-colombia-copa-colombia-men",
       "sport": "Soccer",
       "country": "Colombia",
       "catalog_event": "Copa Colombia | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-03",
-      "official_url": "https://dimayor.com.co/wp-content/uploads/2026/05/Programacion-Copa-FECHA-1A.pdf",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-12",
+      "official_url": "https://www.dimayor.com.co/2026/12/10/programacion-de-la-final-de-la-copa-betplay-dimayor-2026/",
       "evidence_urls": [
         "https://dimayor.com.co/wp-content/uploads/2026/05/Programacion-Copa-FECHA-1A.pdf",
         "https://www.dimayor.com.co/2026/08/19/comunicado-oficial-dimayor-informa-decisiones-de-la-asamblea-extraordinaria/",
-        "https://dimayor.com.co/2026/10/24/programacion-partido-independiente-santa-fe-vs-once-caldas-daf-copa-betplay-dimayor-2026/"
+        "https://dimayor.com.co/2026/10/24/programacion-partido-independiente-santa-fe-vs-once-caldas-daf-copa-betplay-dimayor-2026/",
+        "https://www.dimayor.com.co/2026/12/10/programacion-de-la-final-de-la-copa-betplay-dimayor-2026/",
+        "https://dimayor.com.co/wp-content/uploads/2026/12/Programacion-Copa-FINAL-1.pdf"
       ],
-      "finding": "2026 men's Copa BetPlay opens May 6 with Patriotas-Chico in the official first-round notice. August format revision retains two-legged semifinals/final; October quarterfinal rescheduling makes the early calendar unsuitable for a complete endpoint. No-proposition restriction remains.",
-      "missing_fact": "Exact 2026 final return date after the format and fixture changes.",
-      "next_action": "Recheck the official organizer's updated fixture notices for the missing endpoint; do not infer it from regular-season or phase dates."
+      "finding": "December 10 official final notice and attached schedule fix December 15 first leg and December 19 return leg. May 6 opener retained. No-proposition restriction remains.",
+      "missing_fact": "",
+      "next_action": "Monitor only material official revisions; retain approval, age and source safeguards.",
+      "previous_verification": {
+        "status": "awaiting-published-dates",
+        "season_start_date": null,
+        "season_end_date": null,
+        "finding": "2026 men's Copa BetPlay opens May 6 with Patriotas-Chico in the official first-round notice. August format revision retains two-legged semifinals/final; October quarterfinal rescheduling makes the early calendar unsuitable for a complete endpoint. No-proposition restriction remains.",
+        "missing_fact": "Exact 2026 final return date after the format and fixture changes."
+      },
+      "evidence_verified_at": "2026-12-12",
+      "season_edition": "2026 Copa BetPlay",
+      "season_start_date": "2026-05-06",
+      "season_end_date": "2026-12-19",
+      "endpoint_type": "Scheduled championship final return leg",
+      "progress_kind": "newly-resolved-calendar"
     },
     {
       "key": "soccer-uruguay-supercopa-uruguaya-men",
@@ -2464,15 +2494,30 @@
       "country": "Chile",
       "catalog_event": "Copa Chile | Men",
       "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-03",
-      "official_url": "https://www.campeonatochileno.cl/noticias/es-hoy-es-hoy-comienza-la-liga-de-primera-mercado-libre-y-la-copa-chile-coca-cola-zero-azucar/",
+      "reviewed_at": "2026-12-12",
+      "official_url": "https://www.campeonatochileno.cl/noticias/habra-superclasico-en-la-final-de-la-copa-chile-coca-cola-zero-azucar-colo-colo-y-universidad-de-chile-van-por-el-titulo/",
       "evidence_urls": [
         "https://www.campeonatochileno.cl/noticias/es-hoy-es-hoy-comienza-la-liga-de-primera-mercado-libre-y-la-copa-chile-coca-cola-zero-azucar/",
-        "https://www.campeonatochileno.cl/pagina-2026/"
+        "https://www.campeonatochileno.cl/pagina-2026/",
+        "https://www.campeonatochileno.cl/noticias/habra-superclasico-en-la-final-de-la-copa-chile-coca-cola-zero-azucar-colo-colo-y-universidad-de-chile-van-por-el-titulo/"
       ],
-      "finding": "2026 men's Copa Chile begins January 30 with Antofagasta-Cobreloa. The reviewed official page does not establish the current-edition final date; 2025 final articles and Copa de la Liga are separate and are not substituted.",
-      "missing_fact": "Exact 2026 Copa Chile final date and any applicable subsequent qualification match.",
-      "next_action": "Recheck the exact competition's official edition announcement or fixture notices; do not substitute another phase, division or competition."
+      "finding": "December 10 organizer announcement and current 2026 fixture listing establish Colo-Colo–Universidad de Chile championship final December 13 at 18:00 in Rancagua. Subsequent Chile 4 qualification endpoint remains unresolved.",
+      "missing_fact": "Exact subsequent Chile 4 qualification endpoint and its applicable scope.",
+      "next_action": "Retain partial status until the remaining missing boundary is officially established.",
+      "previous_verification": {
+        "status": "awaiting-published-dates",
+        "season_start_date": null,
+        "season_end_date": null,
+        "finding": "2026 men's Copa Chile begins January 30 with Antofagasta-Cobreloa. The reviewed official page does not establish the current-edition final date; 2025 final articles and Copa de la Liga are separate and are not substituted.",
+        "missing_fact": "Exact 2026 Copa Chile final date and any applicable subsequent qualification match."
+      },
+      "evidence_verified_at": "2026-12-12",
+      "season_edition": "2026 Copa Chile",
+      "season_start_date": "2026-01-30",
+      "season_end_date": "2026-12-13",
+      "endpoint_type": "Cup title final verified; subsequent qualification pending",
+      "progress_kind": "triggered-recheck",
+      "championship_final_date": "2026-12-13"
     },
     {
       "key": "soccer-ecuador-ligapro-serie-a-men",
@@ -10159,24 +10204,25 @@
       "sport": "Soccer",
       "country": "Korea",
       "catalog_event": "K League 1 | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-12",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-29",
+      "evidence_verified_at": "2026-12-12",
       "original_evidence_verified_at": "2026-09-29",
-      "official_url": "https://www.kleague.com/about/competition.do",
+      "official_url": "https://www.kleague.com/news_view.do?orderBy=seq&seq=96969&viewOption=album",
       "evidence_urls": [
-        "https://www.kleague.com/about/competition.do"
+        "https://www.kleague.com/about/competition.do",
+        "https://www.kleague.com/news_view.do?orderBy=seq&seq=96969&viewOption=album"
       ],
-      "finding": "Reconciliation of prior country review, season map and matching source configuration; no new search or complete calendar. K League regulations establish February 28–December 6, 2026 with 33 regular rounds and five final-round matches per club. A scoped official adapter verifies the October 18 FC Seoul–Gimcheon Sangmu Round 32 fixture after K League's published schedule change; later/final-round cards require fresh official publication checks. K League's September 2 official notice fixes the Round 32 FC Seoul–Gimcheon Sangmu match for October 18 at 16:30 Korea time after an ACL2 schedule change. The scoped adapter verifies that exact publication only; the broader 33-round regular season and five-round final phase require continued publication checks.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "finding": "December 4 league notice and current 2026 interdivision regulations fix promotion/relegation legs December 9 and December 12 (14:00 Korea time). Retain February 28 opener; December 6 is league/internal-playoff context only. This endpoint is qualification, not a league-title match.",
+      "progress_kind": "newly-resolved-calendar",
       "season_edition": "2026 K League 1",
       "gender_division": "Senior men’s K League 1 | Men",
       "season_start_date": "2026-02-28",
-      "season_end_date": null,
-      "endpoint_type": "Prior partial edition-specific evidence; complete boundary not promoted",
-      "missing_fact": "Full applicable interdivision relegation/promotion tie endpoint after December 6 league final-group bounds.",
-      "next_action": "Preserve reviewed state, source assignments and all publisher/age/approval holds. Reopen only for an identifiable new official edition publication/revision or new user-supplied evidence.",
+      "season_end_date": "2026-12-12",
+      "endpoint_type": "Full edition including concluding qualification",
+      "missing_fact": "",
+      "next_action": "Monitor only material official revisions; retain approval, age and source safeguards.",
       "revisit_trigger": "Identifiable new official exact-scope edition publication/revision or substantive new user-supplied evidence.",
       "prior_evidence_locations": [
         "PROJECT_CONTROL.md",
@@ -10188,31 +10234,39 @@
         "season_end_date": "2026-12-06",
         "season_window_complete": false
       },
-      "published_phase_end_context": "2026-12-06"
+      "published_phase_end_context": "2026-12-06",
+      "previous_verification": {
+        "status": "awaiting-published-dates",
+        "season_start_date": "2026-02-28",
+        "season_end_date": null,
+        "finding": "Reconciliation of prior country review, season map and matching source configuration; no new search or complete calendar. K League regulations establish February 28–December 6, 2026 with 33 regular rounds and five final-round matches per club. A scoped official adapter verifies the October 18 FC Seoul–Gimcheon Sangmu Round 32 fixture after K League's published schedule change; later/final-round cards require fresh official publication checks. K League's September 2 official notice fixes the Round 32 FC Seoul–Gimcheon Sangmu match for October 18 at 16:30 Korea time after an ACL2 schedule change. The scoped adapter verifies that exact publication only; the broader 33-round regular season and five-round final phase require continued publication checks.",
+        "missing_fact": "Full applicable interdivision relegation/promotion tie endpoint after December 6 league final-group bounds."
+      }
     },
     {
       "key": "soccer-korea-k-league-2-men",
       "sport": "Soccer",
       "country": "Korea",
       "catalog_event": "K League 2 | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-12",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-29",
+      "evidence_verified_at": "2026-12-12",
       "original_evidence_verified_at": "2026-09-29",
-      "official_url": "https://www.kleague.com/about/competition.do",
+      "official_url": "https://www.kleague.com/news_view.do?orderBy=seq&seq=96969&viewOption=album",
       "evidence_urls": [
-        "https://www.kleague.com/about/competition.do"
+        "https://www.kleague.com/about/competition.do",
+        "https://www.kleague.com/news_view.do?orderBy=seq&seq=96969&viewOption=album"
       ],
-      "finding": "Reconciliation of prior country review, season map and matching source configuration; no new search or complete calendar. K League regulations establish the 2026 regular season through November 29 and conditional promotion play-offs through December 6. A scoped official adapter verifies Gimpo FC–Seoul E-Land FC on October 9 at 16:30 Korea time in Round 28; later rounds and cross-division ties remain outside this first adapter slice. K League's September club publication confirms Gimpo FC hosts Seoul E-Land FC in Round 28 on October 9 at 16:30 Korea time. The scoped adapter verifies that exact next fixture only; later regular-season rounds and conditional promotion play-offs remain outside this first slice.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "finding": "December 4 league notice and current 2026 interdivision regulations fix promotion/relegation legs December 9 and December 12 (14:00 Korea time). Retain February 28 opener; December 6 is league/internal-playoff context only. This endpoint is qualification, not a league-title match.",
+      "progress_kind": "newly-resolved-calendar",
       "season_edition": "2026 K League 2",
       "gender_division": "Senior men’s K League 2 | Men",
       "season_start_date": "2026-02-28",
-      "season_end_date": null,
-      "endpoint_type": "Prior partial edition-specific evidence; complete boundary not promoted",
-      "missing_fact": "Full applicable cross-division promotion/relegation tie endpoint; December 6 conditional K2 playoff boundary alone may not cover it.",
-      "next_action": "Preserve reviewed state, source assignments and all publisher/age/approval holds. Reopen only for an identifiable new official edition publication/revision or new user-supplied evidence.",
+      "season_end_date": "2026-12-12",
+      "endpoint_type": "Full edition including concluding qualification",
+      "missing_fact": "",
+      "next_action": "Monitor only material official revisions; retain approval, age and source safeguards.",
       "revisit_trigger": "Identifiable new official exact-scope edition publication/revision or substantive new user-supplied evidence.",
       "prior_evidence_locations": [
         "PROJECT_CONTROL.md",
@@ -10224,7 +10278,14 @@
         "season_end_date": "2026-12-06",
         "season_window_complete": false
       },
-      "published_phase_end_context": "2026-12-06"
+      "published_phase_end_context": "2026-12-06",
+      "previous_verification": {
+        "status": "awaiting-published-dates",
+        "season_start_date": "2026-02-28",
+        "season_end_date": null,
+        "finding": "Reconciliation of prior country review, season map and matching source configuration; no new search or complete calendar. K League regulations establish the 2026 regular season through November 29 and conditional promotion play-offs through December 6. A scoped official adapter verifies Gimpo FC–Seoul E-Land FC on October 9 at 16:30 Korea time in Round 28; later rounds and cross-division ties remain outside this first adapter slice. K League's September club publication confirms Gimpo FC hosts Seoul E-Land FC in Round 28 on October 9 at 16:30 Korea time. The scoped adapter verifies that exact next fixture only; later regular-season rounds and conditional promotion play-offs remain outside this first slice.",
+        "missing_fact": "Full applicable cross-division promotion/relegation tie endpoint; December 6 conditional K2 playoff boundary alone may not cover it."
+      }
     },
     {
       "key": "soccer-kosovo-kosovar-cup-men",
@@ -21082,24 +21143,26 @@
       "country": "International",
       "catalog_event": "Australian Open | Men",
       "gender_division": "Australian Open | Men",
-      "season_edition": "2027",
+      "season_edition": "2027 Australian Open",
       "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "reviewed_at": "2026-12-12",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-26",
+      "evidence_verified_at": "2026-12-12",
       "original_evidence_verified_at": "2026-09-26",
-      "official_url": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+      "official_url": "https://ausopen.com/sites/default/files/2026-08/ao27-provisional-schedule_final.pdf",
       "evidence_urls": [
-        "https://ausopen.com/articles/news/australian-open-2027-dates-announced"
+        "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+        "https://ausopen.com/sites/default/files/2026-08/ao27-provisional-schedule_final.pdf",
+        "https://ausopen.com/ticket-info"
       ],
       "season_start_date": null,
-      "season_end_date": null,
-      "endpoint_type": "Combined tournament envelope retained as context, exact division/qualifying endpoints unverified",
-      "finding": "Reconciliation of prior edition-specific evidence and source/country investigation checkpoints; no repeat publisher research or newly resolved calendar. Official Australian Open 2027 tournament window applies to the men’s competition; match draws and daily order of play require separate verification.",
-      "missing_fact": "Exact men’s qualifying opening and division-specific last championship match. The saved combined tournament/event envelope does not independently establish both gender-specific boundaries; main-draw and qualifying phases must remain separate.",
-      "next_action": "Use an identifiable new or revised official exact-edition publication to establish the precise missing boundary; keep all publisher and compliance holds.",
+      "season_end_date": "2027-01-31",
+      "endpoint_type": "Provisional latest senior championship day; qualifying opener pending",
+      "finding": "Current organizer ticket page links August 2026 AO27 provisional schedule. Senior men singles final is January 31, women singles January 30; senior doubles finals may interchange January 30/31. January 31 is the latest scheduled gender-specific senior championship boundary, subject to change. Exact qualifying opener remains unresolved; exclude junior, wheelchair and mixed competitions.",
+      "missing_fact": "Exact qualifying opening for this senior gender division.",
+      "next_action": "Retain partial status until the remaining missing boundary is officially established.",
       "revisit_trigger": "Identifiable new/revised official exact-edition calendar or substantive new user evidence.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "progress_kind": "triggered-recheck",
       "prior_evidence_locations": [
         "data/catalog-season-map.json",
         "data/global-schedule-sources.json",
@@ -21113,7 +21176,16 @@
       "saved_partial_context": {
         "published_combined_tournament_start": "2027-01-11",
         "published_combined_tournament_end": "2027-01-31"
-      }
+      },
+      "previous_verification": {
+        "status": "awaiting-published-dates",
+        "season_start_date": null,
+        "season_end_date": null,
+        "finding": "Reconciliation of prior edition-specific evidence and source/country investigation checkpoints; no repeat publisher research or newly resolved calendar. Official Australian Open 2027 tournament window applies to the men’s competition; match draws and daily order of play require separate verification.",
+        "missing_fact": "Exact men’s qualifying opening and division-specific last championship match. The saved combined tournament/event envelope does not independently establish both gender-specific boundaries; main-draw and qualifying phases must remain separate."
+      },
+      "championship_final_date": "2027-01-31",
+      "schedule_provisional": true
     },
     {
       "key": "tennis-australian-open-women",
@@ -21121,24 +21193,26 @@
       "country": "International",
       "catalog_event": "Australian Open | Women",
       "gender_division": "Australian Open | Women",
-      "season_edition": "2027",
+      "season_edition": "2027 Australian Open",
       "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "reviewed_at": "2026-12-12",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-26",
+      "evidence_verified_at": "2026-12-12",
       "original_evidence_verified_at": "2026-09-26",
-      "official_url": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+      "official_url": "https://ausopen.com/sites/default/files/2026-08/ao27-provisional-schedule_final.pdf",
       "evidence_urls": [
-        "https://ausopen.com/articles/news/australian-open-2027-dates-announced"
+        "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+        "https://ausopen.com/sites/default/files/2026-08/ao27-provisional-schedule_final.pdf",
+        "https://ausopen.com/ticket-info"
       ],
       "season_start_date": null,
-      "season_end_date": null,
-      "endpoint_type": "Combined tournament envelope retained as context, exact division/qualifying endpoints unverified",
-      "finding": "Reconciliation of prior edition-specific evidence and source/country investigation checkpoints; no repeat publisher research or newly resolved calendar. Official Australian Open 2027 tournament window applies to the women’s competition; match draws and daily order of play require separate verification.",
-      "missing_fact": "Exact women’s qualifying opening and division-specific last championship match. The saved combined tournament/event envelope does not independently establish both gender-specific boundaries; main-draw and qualifying phases must remain separate.",
-      "next_action": "Use an identifiable new or revised official exact-edition publication to establish the precise missing boundary; keep all publisher and compliance holds.",
+      "season_end_date": "2027-01-31",
+      "endpoint_type": "Provisional latest senior championship day; qualifying opener pending",
+      "finding": "Current organizer ticket page links August 2026 AO27 provisional schedule. Senior men singles final is January 31, women singles January 30; senior doubles finals may interchange January 30/31. January 31 is the latest scheduled gender-specific senior championship boundary, subject to change. Exact qualifying opener remains unresolved; exclude junior, wheelchair and mixed competitions.",
+      "missing_fact": "Exact qualifying opening for this senior gender division.",
+      "next_action": "Retain partial status until the remaining missing boundary is officially established.",
       "revisit_trigger": "Identifiable new/revised official exact-edition calendar or substantive new user evidence.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "progress_kind": "triggered-recheck",
       "prior_evidence_locations": [
         "data/catalog-season-map.json",
         "data/global-schedule-sources.json",
@@ -21152,7 +21226,16 @@
       "saved_partial_context": {
         "published_combined_tournament_start": "2027-01-11",
         "published_combined_tournament_end": "2027-01-31"
-      }
+      },
+      "previous_verification": {
+        "status": "awaiting-published-dates",
+        "season_start_date": null,
+        "season_end_date": null,
+        "finding": "Reconciliation of prior edition-specific evidence and source/country investigation checkpoints; no repeat publisher research or newly resolved calendar. Official Australian Open 2027 tournament window applies to the women’s competition; match draws and daily order of play require separate verification.",
+        "missing_fact": "Exact women’s qualifying opening and division-specific last championship match. The saved combined tournament/event envelope does not independently establish both gender-specific boundaries; main-draw and qualifying phases must remain separate."
+      },
+      "championship_final_date": "2027-01-31",
+      "schedule_provisional": true
     },
     {
       "key": "tennis-french-open-men",
@@ -21954,6 +22037,23 @@
       "pending_count": 1,
       "dated": 327,
       "undetermined": 409
+    }
+  ],
+  "follow_up_history": [
+    {
+      "date": "2026-12-12",
+      "keys": [
+        "soccer-colombia-primera-a-men",
+        "soccer-colombia-copa-colombia-men",
+        "soccer-chile-copa-chile-men",
+        "soccer-korea-k-league-1-men",
+        "soccer-korea-k-league-2-men",
+        "tennis-australian-open-men",
+        "tennis-australian-open-women"
+      ],
+      "full_calendars_completed": 4,
+      "partial_boundaries_verified": 3,
+      "result": "Apply December 11 alert evidence; retain Chile qualification and Australian Open qualifying uncertainty. No approval or adapter changes."
     }
   ]
 }

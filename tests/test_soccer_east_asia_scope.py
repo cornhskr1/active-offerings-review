@@ -45,12 +45,12 @@ class EastAsiaScopeTests(unittest.TestCase):
         self.assertTrue(self.events["soccer-japan-japanese-super-cup-men"]["season_hold"])
         self.assertNotIn("season_start_date", self.events["soccer-japan-japanese-super-cup-men"])
 
-    def test_korean_leagues_include_final_phases_but_tie_scope_remains_open(self):
+    def test_korean_leagues_include_official_cross_division_return_leg(self):
         for key in ("soccer-korea-k-league-1-men", "soccer-korea-k-league-2-men"):
             e = self.events[key]
-            self.assertEqual(("2026-02-28", "2026-12-06"), (e.get("season_start_date"), e.get("season_end_date")))
-            self.assertFalse(e["season_window_complete"])
-            self.assertEqual("PARTIAL_WINDOW", self.inventory[key]["season_state"])
+            self.assertEqual(("2026-02-28", "2026-12-12"), (e.get("season_start_date"), e.get("season_end_date")))
+            self.assertTrue(e["season_window_complete"])
+            self.assertEqual("DATED_WINDOW", self.inventory[key]["season_state"])
         self.assertIn("lower-tier", self.events["soccer-korea-korean-fa-cup-men"]["season_basis"])
 
     def test_configured_j1_adapter_and_other_gaps_are_preserved(self):
