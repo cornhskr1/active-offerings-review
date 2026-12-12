@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-06",
+  "generated_at": "2026-12-12",
   "description": "Controlled season mapping for approved catalog events. This file supplements the NRGC catalog and does not determine permissibility.",
   "catalog_role_overrides": [],
   "source_mappings": [
@@ -6982,19 +6982,22 @@
             {
               "key": "soccer-chile-copa-chile-men",
               "catalog_event": "Copa Chile | Men",
-              "season_window": "2026-01-30 – full endpoint unverified",
-              "season_basis": "2026 men's Copa Chile begins January 30 with Antofagasta-Cobreloa. The reviewed official page does not establish the current-edition final date; 2025 final articles and Copa de la Liga are separate and are not substituted.",
-              "last_verified": "2026-11-03",
+              "season_window": "2026-01-30 – 2026-12-13 (partial; later qualification pending)",
+              "season_basis": "December 10 organizer announcement and current 2026 fixture listing establish Colo-Colo–Universidad de Chile championship final December 13 at 18:00 in Rancagua. Subsequent Chile 4 qualification endpoint remains unresolved.",
+              "last_verified": "2026-12-12",
               "restrictions": [],
               "source_id": "conmebol-soccer-chile-copa-chile-men",
               "season_start_date": "2026-01-30",
-              "season_source_url": "https://www.campeonatochileno.cl/noticias/es-hoy-es-hoy-comienza-la-liga-de-primera-mercado-libre-y-la-copa-chile-coca-cola-zero-azucar/",
+              "season_source_url": "https://www.campeonatochileno.cl/noticias/habra-superclasico-en-la-final-de-la-copa-chile-coca-cola-zero-azucar-colo-colo-y-universidad-de-chile-van-por-el-titulo/",
               "season_evidence_urls": [
                 "https://www.campeonatochileno.cl/noticias/es-hoy-es-hoy-comienza-la-liga-de-primera-mercado-libre-y-la-copa-chile-coca-cola-zero-azucar/",
-                "https://www.campeonatochileno.cl/pagina-2026/"
+                "https://www.campeonatochileno.cl/pagina-2026/",
+                "https://www.campeonatochileno.cl/noticias/habra-superclasico-en-la-final-de-la-copa-chile-coca-cola-zero-azucar-colo-colo-y-universidad-de-chile-van-por-el-titulo/"
               ],
               "season_window_complete": false,
-              "season_verification_status": "awaiting-published-dates"
+              "season_verification_status": "awaiting-published-dates",
+              "season_end_date": "2026-12-13",
+              "season_edition": "2026 Copa Chile"
             }
           ]
         },
@@ -7006,42 +7009,50 @@
             {
               "key": "soccer-colombia-primera-a-men",
               "catalog_event": "Primera A | Men",
-              "season_window": "2026-01-16 – full endpoint unverified",
-              "season_basis": "2026 annual men's Primera A scope begins January 16 in Liga I. The later Liga II rescheduling announcement prevents treating the early second-semester calendar as a verified final endpoint. Full Liga II final return date remains unverified; no-proposition restriction remains.",
-              "last_verified": "2026-11-03",
+              "season_window": "2026-01-16 – 2026-12-16",
+              "season_basis": "December 10 official Liga II final notice and attached V65 schedule explicitly fix the return leg for December 16, 2026. Annual scope retains January 16 Liga I opening. No-proposition restriction remains.",
+              "last_verified": "2026-12-12",
               "restrictions": [
                 "NO PROPOSITION WAGERS"
               ],
               "source_id": "conmebol-soccer-colombia-primera-a-men",
               "season_start_date": "2026-01-16",
-              "season_source_url": "https://dimayor.com.co/wp-content/uploads/2026/01/PROGRAMACION-LIGA-BETPLAY-DIMAYOR-I-2026-FECHA-1-19-10-_compressed.pdf",
+              "season_source_url": "https://www.dimayor.com.co/2026/12/10/programacion-de-la-final-de-la-liga-betplay-dimayor-ll-2026/",
               "season_evidence_urls": [
                 "https://dimayor.com.co/wp-content/uploads/2026/01/PROGRAMACION-LIGA-BETPLAY-DIMAYOR-I-2026-FECHA-1-19-10-_compressed.pdf",
                 "https://dimayor.com.co/wp-content/uploads/2026/04/CALENDARIO-Segundo-Semestre-2026-V1-2.pdf",
-                "https://dimayor.com.co/2026/09/04/confirmacion-de-la-programacion-de-la-liga-betplay-dimayor-ll-2026/"
+                "https://dimayor.com.co/2026/09/04/confirmacion-de-la-programacion-de-la-liga-betplay-dimayor-ll-2026/",
+                "https://www.dimayor.com.co/2026/12/10/programacion-de-la-final-de-la-liga-betplay-dimayor-ll-2026/",
+                "https://dimayor.com.co/wp-content/uploads/2026/12/PROG-CUAD-LIGA-BETPLAY-DIMAYOR-II-2026-V65.pdf"
               ],
-              "season_window_complete": false,
-              "season_verification_status": "awaiting-published-dates"
+              "season_window_complete": true,
+              "season_verification_status": "verified-complete",
+              "season_end_date": "2026-12-16",
+              "season_edition": "2026 annual Primera A; Liga II final"
             },
             {
               "key": "soccer-colombia-copa-colombia-men",
               "catalog_event": "Copa Colombia | Men",
-              "season_window": "2026-05-06 – full endpoint unverified",
-              "season_basis": "2026 men's Copa BetPlay opens May 6 with Patriotas-Chico in the official first-round notice. August format revision retains two-legged semifinals/final; October quarterfinal rescheduling makes the early calendar unsuitable for a complete endpoint. No-proposition restriction remains.",
-              "last_verified": "2026-11-03",
+              "season_window": "2026-05-06 – 2026-12-19",
+              "season_basis": "December 10 official final notice and attached schedule fix December 15 first leg and December 19 return leg. May 6 opener retained. No-proposition restriction remains.",
+              "last_verified": "2026-12-12",
               "restrictions": [
                 "NO PROPOSITION WAGERS"
               ],
               "source_id": "conmebol-soccer-colombia-copa-colombia-men",
               "season_start_date": "2026-05-06",
-              "season_source_url": "https://dimayor.com.co/wp-content/uploads/2026/05/Programacion-Copa-FECHA-1A.pdf",
+              "season_source_url": "https://www.dimayor.com.co/2026/12/10/programacion-de-la-final-de-la-copa-betplay-dimayor-2026/",
               "season_evidence_urls": [
                 "https://dimayor.com.co/wp-content/uploads/2026/05/Programacion-Copa-FECHA-1A.pdf",
                 "https://www.dimayor.com.co/2026/08/19/comunicado-oficial-dimayor-informa-decisiones-de-la-asamblea-extraordinaria/",
-                "https://dimayor.com.co/2026/10/24/programacion-partido-independiente-santa-fe-vs-once-caldas-daf-copa-betplay-dimayor-2026/"
+                "https://dimayor.com.co/2026/10/24/programacion-partido-independiente-santa-fe-vs-once-caldas-daf-copa-betplay-dimayor-2026/",
+                "https://www.dimayor.com.co/2026/12/10/programacion-de-la-final-de-la-copa-betplay-dimayor-2026/",
+                "https://dimayor.com.co/wp-content/uploads/2026/12/Programacion-Copa-FINAL-1.pdf"
               ],
-              "season_window_complete": false,
-              "season_verification_status": "awaiting-published-dates"
+              "season_window_complete": true,
+              "season_verification_status": "verified-complete",
+              "season_end_date": "2026-12-19",
+              "season_edition": "2026 Copa BetPlay"
             },
             {
               "key": "soccer-colombia-superliga-colombiana-men",
@@ -9048,26 +9059,40 @@
             {
               "key": "soccer-korea-k-league-1-men",
               "catalog_event": "K League 1 | Men",
-              "season_window": "February 28–December 6, 2026 league phases; relegation tie scope pending",
+              "season_window": "2026-02-28 – 2026-12-12",
               "source_id": "soccer-afc-korea-k-league-1-men",
-              "season_basis": "K League regulations establish February 28–December 6, 2026 with 33 regular rounds and five final-round matches per club. A scoped official adapter verifies the October 18 FC Seoul–Gimcheon Sangmu Round 32 fixture after K League's published schedule change; later/final-round cards require fresh official publication checks.",
-              "last_verified": "2026-09-29",
+              "season_basis": "December 4 league notice and current 2026 interdivision regulations fix promotion/relegation legs December 9 and December 12 (14:00 Korea time). Retain February 28 opener; December 6 is league/internal-playoff context only. This endpoint is qualification, not a league-title match.",
+              "last_verified": "2026-12-12",
               "restrictions": [],
               "season_start_date": "2026-02-28",
-              "season_end_date": "2026-12-06",
-              "season_window_complete": false
+              "season_end_date": "2026-12-12",
+              "season_window_complete": true,
+              "season_verification_status": "verified-complete",
+              "season_edition": "2026 K League 1",
+              "season_source_url": "https://www.kleague.com/news_view.do?orderBy=seq&seq=96969&viewOption=album",
+              "season_evidence_urls": [
+                "https://www.kleague.com/about/competition.do",
+                "https://www.kleague.com/news_view.do?orderBy=seq&seq=96969&viewOption=album"
+              ]
             },
             {
               "key": "soccer-korea-k-league-2-men",
               "catalog_event": "K League 2 | Men",
-              "season_window": "February 28–December 6, 2026 league and promotion play-offs; later tie scope pending",
+              "season_window": "2026-02-28 – 2026-12-12",
               "source_id": "soccer-afc-korea-k-league-2-men",
-              "season_basis": "K League regulations establish the 2026 regular season through November 29 and conditional promotion play-offs through December 6. A scoped official adapter verifies Gimpo FC–Seoul E-Land FC on October 9 at 16:30 Korea time in Round 28; later rounds and cross-division ties remain outside this first adapter slice.",
-              "last_verified": "2026-09-29",
+              "season_basis": "December 4 league notice and current 2026 interdivision regulations fix promotion/relegation legs December 9 and December 12 (14:00 Korea time). Retain February 28 opener; December 6 is league/internal-playoff context only. This endpoint is qualification, not a league-title match.",
+              "last_verified": "2026-12-12",
               "restrictions": [],
               "season_start_date": "2026-02-28",
-              "season_end_date": "2026-12-06",
-              "season_window_complete": false
+              "season_end_date": "2026-12-12",
+              "season_window_complete": true,
+              "season_verification_status": "verified-complete",
+              "season_edition": "2026 K League 2",
+              "season_source_url": "https://www.kleague.com/news_view.do?orderBy=seq&seq=96969&viewOption=album",
+              "season_evidence_urls": [
+                "https://www.kleague.com/about/competition.do",
+                "https://www.kleague.com/news_view.do?orderBy=seq&seq=96969&viewOption=album"
+              ]
             },
             {
               "key": "soccer-korea-korean-fa-cup-men",
@@ -12566,30 +12591,42 @@
                 {
                   "key": "tennis-australian-open-men",
                   "label": "Australian Open | Men",
-                  "season_window": "2027-01-11–2027-01-31 · next published edition",
-                  "season_basis": "Official Australian Open 2027 tournament window applies to the men’s competition; match draws and daily order of play require separate verification.",
+                  "season_window": "Qualifying opener unresolved – 2027-01-31 (partial; provisional)",
+                  "season_basis": "Current organizer ticket page links August 2026 AO27 provisional schedule. Senior men singles final is January 31, women singles January 30; senior doubles finals may interchange January 30/31. January 31 is the latest scheduled gender-specific senior championship boundary, subject to change. Exact qualifying opener remains unresolved; exclude junior, wheelchair and mixed competitions.",
                   "source_id": "tennis-australian-open-men",
-                  "last_verified": "2026-09-26",
+                  "last_verified": "2026-12-12",
                   "season_window_complete": false,
                   "season_verification_status": "awaiting-published-dates",
-                  "season_source_url": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+                  "season_source_url": "https://ausopen.com/sites/default/files/2026-08/ao27-provisional-schedule_final.pdf",
                   "season_evidence_urls": [
-                    "https://ausopen.com/articles/news/australian-open-2027-dates-announced"
-                  ]
+                    "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+                    "https://ausopen.com/sites/default/files/2026-08/ao27-provisional-schedule_final.pdf",
+                    "https://ausopen.com/ticket-info"
+                  ],
+                  "season_start_date": null,
+                  "season_end_date": "2027-01-31",
+                  "season_edition": "2027 Australian Open",
+                  "schedule_provisional": true
                 },
                 {
                   "key": "tennis-australian-open-women",
                   "label": "Australian Open | Women",
-                  "season_window": "2027-01-11–2027-01-31 · next published edition",
-                  "season_basis": "Official Australian Open 2027 tournament window applies to the women’s competition; match draws and daily order of play require separate verification.",
+                  "season_window": "Qualifying opener unresolved – 2027-01-31 (partial; provisional)",
+                  "season_basis": "Current organizer ticket page links August 2026 AO27 provisional schedule. Senior men singles final is January 31, women singles January 30; senior doubles finals may interchange January 30/31. January 31 is the latest scheduled gender-specific senior championship boundary, subject to change. Exact qualifying opener remains unresolved; exclude junior, wheelchair and mixed competitions.",
                   "source_id": "tennis-australian-open-women",
-                  "last_verified": "2026-09-26",
+                  "last_verified": "2026-12-12",
                   "season_window_complete": false,
                   "season_verification_status": "awaiting-published-dates",
-                  "season_source_url": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+                  "season_source_url": "https://ausopen.com/sites/default/files/2026-08/ao27-provisional-schedule_final.pdf",
                   "season_evidence_urls": [
-                    "https://ausopen.com/articles/news/australian-open-2027-dates-announced"
-                  ]
+                    "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+                    "https://ausopen.com/sites/default/files/2026-08/ao27-provisional-schedule_final.pdf",
+                    "https://ausopen.com/ticket-info"
+                  ],
+                  "season_start_date": null,
+                  "season_end_date": "2027-01-31",
+                  "season_edition": "2027 Australian Open",
+                  "schedule_provisional": true
                 }
               ]
             },
