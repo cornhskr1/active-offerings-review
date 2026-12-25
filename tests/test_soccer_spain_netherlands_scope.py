@@ -38,7 +38,7 @@ class SpainNetherlandsScopeTests(unittest.TestCase):
             "soccer-spain-supercopa-de-espa-a-men": ("2027-02-02", "2027-02-06"),
             "soccer-spain-primera-federaci-n-femenina-women": (None, None),
             "soccer-spain-copa-de-la-reina-women": ("2026-09-09", "2027-05-15"),
-            "soccer-spain-supercopa-de-espa-a-femenina-women": (None, None),
+            "soccer-spain-supercopa-de-espa-a-femenina-women": ("2027-01-19", "2027-01-23"),
             "soccer-spain-laliga-men": ("2026-08-15", "2027-05-30"),
             "soccer-spain-segunda-divisi-n-men": ("2026-08-14", "2027-06-20"),
             "soccer-spain-liga-f-women": (None, None),

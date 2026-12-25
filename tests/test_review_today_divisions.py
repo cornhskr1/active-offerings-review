@@ -269,7 +269,7 @@ assert(holds.every(card=>/Do not substitute/.test(card.reason)));
 """
         subprocess.run(["node", "-e", script], check=True, cwd=ROOT)
 
-    def test_supercopa_calendar_holds_remain_visible_with_configured_gap_sources(self):
+    def test_supercopa_resolved_calendars_do_not_create_hold_cards(self):
         script = """
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
@@ -289,10 +289,13 @@ function sourceCatalogMapping(){return null}
         script += """
 const holds=scheduleCoverageAttention('2026-09-26').filter(card=>
   card.sport==='Volleyball'&&card.type==='SCOPE/CALENDAR HOLD'&&card.league.startsWith('Brazilian Supercopa'));
-assert.equal(holds.length,2);
-assert(holds.some(card=>card.league==='Brazilian Supercopa | Men'&&/October 23/.test(card.reason)));
-assert(holds.some(card=>card.league==='Brazilian Supercopa | Women'&&/October 16/.test(card.reason)));
-assert(holds.every(card=>card.source_url==='https://cbv.com.br/volei-de-quadra/supercopa'));
+assert.equal(holds.length,0);
+for(const [gender,day] of [['men','2026-10-23'],['women','2026-10-16']]){
+  const mapped=mappedCatalogEventForSource(`volleyball-brazil-supercopa-${gender}`);
+  assert.equal(mapped.season_hold,undefined);
+  assert.equal(mapped.season_start_date,day);
+  assert.equal(mapped.season_end_date,day);
+}
 """
         subprocess.run(["node", "-e", script], check=True, cwd=ROOT)
 
