@@ -204,9 +204,9 @@ for(const [now,fresh,stale] of [['2026-10-19T10:00:00Z',1,0],['2026-10-22T10:00:
     def test_totals_partition_real_retained_data(self):
         read = lambda name: json.loads((ROOT / 'data' / name).read_text())
         r = build(coverage=read('priority2-coverage-inventory.json'), global_=read('global-schedule.json'), oddsMap=read('odds-api-catalog-mappings.json'))
-        self.assertEqual(r['totals']['identities'], 733)
-        self.assertEqual(sum(r['totals'][k] for k in ['fresh', 'stale', 'healthy_empty', 'inactive_unknown', 'unmapped', 'reference_only']), 733)
-        self.assertEqual(r['totals']['mapped'] + r['totals']['not_mapped'], 733)
+        self.assertEqual(r['totals']['identities'], 736)
+        self.assertEqual(sum(r['totals'][k] for k in ['fresh', 'stale', 'healthy_empty', 'inactive_unknown', 'unmapped', 'reference_only']), 736)
+        self.assertEqual(r['totals']['mapped'] + r['totals']['not_mapped'], 736)
         self.assertFalse(any('espn.com' in f['name'] for f in r['providerFamilies']))
 
 

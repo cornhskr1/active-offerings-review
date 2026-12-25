@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-25",
   "description": "Research checkpoint for the accelerated season-verification pass. Entries record reviewed results only; absence does not imply that a record cannot be confirmed. Season evidence does not establish wagering eligibility or refresh event feeds.",
   "baseline_commit": "b42282744cdc9f08bd864d9bc6774f24f734ad5f",
   "baseline_dated_records": 317,
@@ -21,11 +21,11 @@
     "reviewed_count": 735,
     "pending_count": 1,
     "canonical_key_sha256": "0632273fc62a11e98850a56c1651dbb27e6b72e06c67dab099abeea3e46aad13",
-    "reconciled_at": "2026-12-12",
+    "reconciled_at": "2026-12-25",
     "status_counts": {
-      "awaiting-published-dates": 247,
-      "verified-complete": 327,
-      "manual-verification-needed": 47,
+      "awaiting-published-dates": 237,
+      "verified-complete": 339,
+      "manual-verification-needed": 45,
       "source-access-held": 48,
       "not-scheduled": 10,
       "scope-conflict": 24,
@@ -34,7 +34,7 @@
       "not-yet-reviewed": 1
     },
     "first_pass_complete": false,
-    "meaning": "735 reviewed identities; WTA 125 season review pending. December 12 follow-up completes four windows and preserves three partial windows.",
+    "meaning": "735 reviewed identities; WTA 125 season review pending. December 25 follow-up completes 12 windows, verifies four partial boundaries and records one unresolved championship revision.",
     "saved_source_presentation": {
       "as_of": "2026-11-16",
       "dated": 327,
@@ -47,8 +47,8 @@
       "first-time-unresolved": 79
     },
     "triggered_rechecks": 0,
-    "latest_follow_up_commit_base": "4aa75ca521b554268dc5ea51bc1b3e3ff3b167d6",
-    "post_first_pass_triggered_rechecks": 23
+    "latest_follow_up_commit_base": "0f285b62b14866c9744f341f89a2e00511e58a56",
+    "post_first_pass_triggered_rechecks": 40
   },
   "records": [
     {
@@ -163,16 +163,36 @@
       "sport": "Basketball",
       "country": "France",
       "catalog_event": "French Cup | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-03",
-      "official_url": "https://www.ffbb.com/actualites/la-competition-commence-en-coupe-de-france",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
+      "official_url": "https://coupedefrance.ffbb.com/masculin/actualite/90183",
       "evidence_urls": [
         "https://www.ffbb.com/actualites/la-competition-commence-en-coupe-de-france",
-        "https://billetterie.ffbb.com/fr"
+        "https://billetterie.ffbb.com/fr",
+        "https://coupedefrance.ffbb.com/masculin/actualite/90183",
+        "https://coupedefrance.ffbb.com/masculin/actualite/90099"
       ],
-      "finding": "FFBB confirms the 2026–27 men's cup began September 12. Its ticket site lists the combined finals weekend on April 23–24, 2027 without identifying the men's final day, so the exact full men's window remains partial.",
-      "missing_fact": "Which day of the April 23–24, 2027 combined finals weekend hosts the men's final.",
-      "next_action": "Check the division-specific finals programme; retain partial status until the men's date is explicit."
+      "finding": "FFBB’s December 1 finals programme, reaffirmed December 18, assigns the professional men’s Trophée Robert Busnel final to April 24, 2027. April 23 is the distinct Trophée competition; women and U18 finals remain separate. Retain the September 12, 2026 opener. The published programme remains subject to TV modifications.",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "official_url": "https://www.ffbb.com/actualites/la-competition-commence-en-coupe-de-france",
+          "finding": "FFBB confirms the 2026–27 men's cup began September 12. Its ticket site lists the combined finals weekend on April 23–24, 2027 without identifying the men's final day, so the exact full men's window remains partial.",
+          "missing_fact": "Which day of the April 23–24, 2027 combined finals weekend hosts the men's final.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": "2026-09-12",
+          "map_end_date": null
+        }
+      ],
+      "evidence_verified_at": "2026-12-25",
+      "season_edition": "2026/27 Coupe de France masculine, Trophée Robert Busnel",
+      "season_start_date": "2026-09-12",
+      "season_end_date": "2027-04-24",
+      "endpoint_type": "scheduled senior professional men’s cup final",
+      "progress_kind": "triggered-recheck"
     },
     {
       "key": "basketball-gr-cup",
@@ -2128,16 +2148,38 @@
       "country": "Chile",
       "catalog_event": "Liga Nacional de Basquetbol de Chile (LNB) | Men",
       "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-03",
-      "official_url": "https://lnbchile.com/noticias/uc-y-colo-colo-daran-el-salto-inicial-al-torneo-de-clausura-2026-de-la-lnb",
+      "reviewed_at": "2026-12-25",
+      "official_url": "https://lnbchile.com/noticias/valdivia-gana-con-autoridad-y-fuerza-el-sexto-juego-en-las-finales",
       "evidence_urls": [
         "https://lnbchile.com/noticias/uc-y-colo-colo-daran-el-salto-inicial-al-torneo-de-clausura-2026-de-la-lnb",
         "https://lnbchile.com/noticias/ocho-equipos-y-un-objetivo-la-liga-chery-by-cecinas-llanquihue-2026-comienza-sus-playoffs",
-        "https://lnbchile.com/liga/uno/calendario"
+        "https://lnbchile.com/liga/uno/calendario",
+        "https://lnbchile.com/noticias/valdivia-gana-con-autoridad-y-fuerza-el-sexto-juego-en-las-finales",
+        "https://lnbchile.com/noticias/la-dinastia-vs-toda-una-ciudad-colegio-los-leones-vs-cd-valdivia-protagonizaran-las-finales-de-la-lnb"
       ],
-      "finding": "Current men's Liga Chery Clausura 2026 opened July 8. The November 2 playoff announcement publishes quarterfinals only, through possible November 16 games. Full scope includes best-of-seven championship and relegation playout; neither endpoint is established. Removes recurring March-December estimate.",
-      "missing_fact": "Exact championship and relegation-playout endpoints for Clausura 2026.",
-      "next_action": "Recheck the official complete schedule when final dates are published."
+      "finding": "The LNB championship programme and December 23 live-series report explicitly place possible deciding Game 7 on December 29, 2026. The full catalog window also includes relegation playout, whose endpoint remains unverified. Store the championship boundary separately; do not promote it to the full season end.",
+      "missing_fact": "Exact concluding relegation-playout date and confirmation of the full Clausura 2026 endpoint.",
+      "next_action": "Recheck the remaining missing fact against an identifiable official exact-edition publication.",
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "official_url": "https://lnbchile.com/noticias/uc-y-colo-colo-daran-el-salto-inicial-al-torneo-de-clausura-2026-de-la-lnb",
+          "finding": "Current men's Liga Chery Clausura 2026 opened July 8. The November 2 playoff announcement publishes quarterfinals only, through possible November 16 games. Full scope includes best-of-seven championship and relegation playout; neither endpoint is established. Removes recurring March-December estimate.",
+          "missing_fact": "Exact championship and relegation-playout endpoints for Clausura 2026.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": "2026-07-08",
+          "map_end_date": null
+        }
+      ],
+      "evidence_verified_at": "2026-12-25",
+      "season_edition": "2026 Liga Chery Clausura men",
+      "season_start_date": "2026-07-08",
+      "season_end_date": null,
+      "endpoint_type": "championship last possible Game 7; full relegation-inclusive endpoint unresolved",
+      "progress_kind": "triggered-recheck",
+      "championship_end_date": "2026-12-29",
+      "championship_endpoint_type": "last-possible-final-game-7"
     },
     {
       "key": "basketball-cl-copa",
@@ -2413,16 +2455,35 @@
       "sport": "Soccer",
       "country": "Uruguay",
       "catalog_event": "Campeonato Uruguayo | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-03",
-      "official_url": "https://www.auf.org.uy/comienza-la-liga-auf-uruguaya-2026/",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
+      "official_url": "https://www.auf.org.uy/los-ganadores-mensuales-de-premios-auf-2026/",
       "evidence_urls": [
         "https://www.auf.org.uy/comienza-la-liga-auf-uruguaya-2026/",
-        "https://www.auf.org.uy/liga-auf-uruguaya/"
+        "https://www.auf.org.uy/liga-auf-uruguaya/",
+        "https://www.auf.org.uy/los-ganadores-mensuales-de-premios-auf-2026/"
       ],
-      "finding": "Indexed AUF opening announcement and fixtures establish February 6 for the 2026 men's league. The full championship playoff endpoint is not established; a general December deadline is not an exact final fixture. Direct AUF retrieval timed out.",
-      "missing_fact": "Exact last applicable 2026 championship playoff/final date.",
-      "next_action": "Recheck the official organizer's updated fixture notices for the missing endpoint; do not infer it from regular-season or phase dates."
+      "finding": "AUF’s December 14 season awards review explicitly dates Peñarol–Liverpool to December 6, 2026 and labels it the Liga AUF Uruguaya final return leg. This resolves the recorded 2026 championship endpoint; the February 6 opener is retained and no next-season rollover is made.",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "official_url": "https://www.auf.org.uy/comienza-la-liga-auf-uruguaya-2026/",
+          "finding": "Indexed AUF opening announcement and fixtures establish February 6 for the 2026 men's league. The full championship playoff endpoint is not established; a general December deadline is not an exact final fixture. Direct AUF retrieval timed out.",
+          "missing_fact": "Exact last applicable 2026 championship playoff/final date.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": "2026-02-06",
+          "map_end_date": null
+        }
+      ],
+      "evidence_verified_at": "2026-12-25",
+      "season_edition": "2026 Liga AUF Uruguaya men",
+      "season_start_date": "2026-02-06",
+      "season_end_date": "2026-12-06",
+      "endpoint_type": "actual championship final return leg",
+      "progress_kind": "triggered-recheck"
     },
     {
       "key": "soccer-uruguay-segunda-divisi-n-men",
@@ -2524,17 +2585,37 @@
       "sport": "Soccer",
       "country": "Ecuador",
       "catalog_event": "LigaPro Serie A | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-03",
-      "official_url": "https://ligapro.ec/se-termino-la-espera-volvio-nuestra-liga-ecuabet/",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
+      "official_url": "https://ligapro.ec/finalizo-la-liga-ecuabet-temporada-2026/",
       "evidence_urls": [
         "https://ligapro.ec/se-termino-la-espera-volvio-nuestra-liga-ecuabet/",
         "https://ligapro.ec/acta-de-programacion-fecha-5-fase-final-de-la-liga-ecuabet/",
-        "https://ligapro.ec/concursoprogillette/reglas-del-concurso"
+        "https://ligapro.ec/concursoprogillette/reglas-del-concurso",
+        "https://ligapro.ec/finalizo-la-liga-ecuabet-temporada-2026/",
+        "https://ligapro.ec/concursoprogillette/"
       ],
-      "finding": "2026 men's Serie A opens February 20 with Orense-LDU. The format includes championship and relegation hexagonals plus a Sudamericana quadrangular. LigaPro promotional rules mention December 13 as tournament completion, but a full fixture endpoint across all groups is not established from the reviewed programming notices; retain a partial window.",
-      "missing_fact": "Official last fixture date covering all 2026 final-stage groups; corroborate the promotional December 13 reference.",
-      "next_action": "Recheck the exact competition's official edition announcement or fixture notices; do not substitute another phase, division or competition."
+      "finding": "LigaPro’s December 14 report explicitly announces the conclusion of the 2026 season and recounts the final Friday–Sunday round, including relegation and Libertadores places. It corroborates the organizer’s explicit December 13 tournament-completion date in its ProGillette rules. This is completed final-stage coverage, not a last listed regular-season fixture; retain the February 20 opener.",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "official_url": "https://ligapro.ec/se-termino-la-espera-volvio-nuestra-liga-ecuabet/",
+          "finding": "2026 men's Serie A opens February 20 with Orense-LDU. The format includes championship and relegation hexagonals plus a Sudamericana quadrangular. LigaPro promotional rules mention December 13 as tournament completion, but a full fixture endpoint across all groups is not established from the reviewed programming notices; retain a partial window.",
+          "missing_fact": "Official last fixture date covering all 2026 final-stage groups; corroborate the promotional December 13 reference.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": "2026-02-20",
+          "map_end_date": null
+        }
+      ],
+      "evidence_verified_at": "2026-12-25",
+      "season_edition": "2026 LigaPro Serie A men",
+      "season_start_date": "2026-02-20",
+      "season_end_date": "2026-12-13",
+      "endpoint_type": "actual full final-stage season conclusion",
+      "progress_kind": "triggered-recheck"
     },
     {
       "key": "soccer-ecuador-copa-ecuador-men",
@@ -8137,30 +8218,60 @@
       "country": "Costa Rica",
       "catalog_event": "Liga FPD | Men",
       "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
-      "evidence_verified_at": "2026-11-06",
-      "official_url": "https://www.saprissa.com/noticias/saprissa-ya-conoce-su-ruta-para-el-torneo-de-apertura-2026",
+      "reviewed_at": "2026-12-25",
+      "evidence_verified_at": "2026-12-25",
+      "official_url": "https://www.saprissa.com/noticias/aqui-todos-los-detalles-de-la-gran-final",
       "evidence_urls": [
         "https://www.saprissa.com/noticias/saprissa-ya-conoce-su-ruta-para-el-torneo-de-apertura-2026",
         "https://www.unafut.com/calendario/",
-        "https://www.herediano.com/"
+        "https://www.herediano.com/",
+        "https://www.saprissa.com/noticias/aqui-todos-los-detalles-de-la-gran-final"
       ],
-      "finding": "The club-authored Saprissa calendar explicitly dates the Apertura semifinal legs December 9/10 and 12/13, second-phase final December 16/20 and conditional Gran Final December 23/26. December 20 is not the full endpoint. Opening is expressed as the weekend of July 26 and Saprissa’s own first match July 26, which does not prove the league’s earliest individual fixture. UNAFUT homepage/calendar returned 502; no bypass or ESPN request. Remove the unsupported year-round January 1–December 31 template; Clausura is a distinct edition.",
-      "progress_kind": "first-time-unresolved",
+      "finding": "The prior conditional Gran Final return date December 26, 2026 comes from Saprissa’s earlier calendar. The same club’s newer December 21 official notice instead gives December 30 first leg and January 3, 2027 return at Saprissa. Current UNAFUT pages did not expose readable schedule corroboration. Flag the material revision, withdraw the old date from verified end-date use, and keep both the exact opener and league-confirmed endpoint unresolved. January 3 is a reported club revision, not a verified league endpoint.",
+      "progress_kind": "triggered-recheck",
       "season_edition": "2026 Liga FPD Apertura",
       "gender_division": "Senior men’s Costa Rican top-flight Apertura; not Clausura, Cup or Supercopa",
       "season_start_date": null,
-      "season_end_date": "2026-12-26",
-      "endpoint_type": "published conditional Gran Final return leg; exact opening unconfirmed",
-      "missing_fact": "Exact earliest Apertura 2026 league fixture, rather than the general July 26 opening weekend.",
-      "next_action": "Provide or await an identifiable official exact opening-round fixture export/revision; retain the December 26 conditional full endpoint separately.",
+      "season_end_date": null,
+      "endpoint_type": "reported championship revision awaiting league corroboration",
+      "missing_fact": "Exact earliest Apertura 2026 fixture and readable UNAFUT corroboration of the revised championship return-leg date.",
+      "next_action": "Recheck the remaining missing fact against an identifiable official exact-edition publication.",
       "revisit_trigger": "Identifiable new official edition-specific schedule/revision, or new user-supplied official evidence.",
       "opening_round_context": "weekend of 2026-07-26",
       "regular_season_end_date": "2026-11-29",
-      "conditional_grand_final_dates": [
-        "2026-12-23",
-        "2026-12-26"
-      ]
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2026 Liga FPD Apertura",
+          "season_start_date": null,
+          "season_end_date": "2026-12-26",
+          "endpoint_type": "published conditional Gran Final return leg; exact opening unconfirmed",
+          "official_url": "https://www.saprissa.com/noticias/saprissa-ya-conoce-su-ruta-para-el-torneo-de-apertura-2026",
+          "finding": "The club-authored Saprissa calendar explicitly dates the Apertura semifinal legs December 9/10 and 12/13, second-phase final December 16/20 and conditional Gran Final December 23/26. December 20 is not the full endpoint. Opening is expressed as the weekend of July 26 and Saprissa’s own first match July 26, which does not prove the league’s earliest individual fixture. UNAFUT homepage/calendar returned 502; no bypass or ESPN request. Remove the unsupported year-round January 1–December 31 template; Clausura is a distinct edition.",
+          "missing_fact": "Exact earliest Apertura 2026 league fixture, rather than the general July 26 opening weekend.",
+          "conditional_grand_final_dates": [
+            "2026-12-23",
+            "2026-12-26"
+          ],
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": "2026-12-26"
+        }
+      ],
+      "unconfirmed_revised_end_date": "2027-01-03",
+      "unconfirmed_revised_grand_final_dates": [
+        "2026-12-30",
+        "2027-01-03"
+      ],
+      "verification_conflict": {
+        "status": "revision-awaiting-league-corroboration",
+        "prior_conditional_end_date": "2026-12-26",
+        "reported_revised_end_date": "2027-01-03",
+        "reported_revised_date_source_type": "official-club-notice",
+        "reported_revised_publication_date": "2026-12-21",
+        "league_confirmation": "unverified"
+      }
     },
     {
       "key": "soccer-costa-rica-supercopa-de-costa-rica-men",
@@ -8866,26 +8977,44 @@
       "sport": "Soccer",
       "country": "Guatemala",
       "catalog_event": "Liga Nacional | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
-      "evidence_verified_at": "2026-11-06",
-      "official_url": "https://ligagt.org/calendar/calendarioactual/",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
+      "evidence_verified_at": "2026-12-25",
+      "official_url": "https://ligagt.org/event/municipal-vs-xelaju-mc-3/",
       "evidence_urls": [
         "https://ligagt.org/calendar/calendarioactual/",
         "https://ligagt.org/calendario/",
-        "https://ligagt.org/league/liga-nacional/"
+        "https://ligagt.org/league/liga-nacional/",
+        "https://ligagt.org/event/municipal-vs-xelaju-mc-3/",
+        "https://ligagt.org/"
       ],
-      "finding": "The league’s own senior Mayor calendar has Jornada 1 Antigua GFC–Marquense and Municipal–Mixco on July 24, 2026, before the secondary July 25 claim. The regular-season table extends to Jornada 22 November 28; it does not establish the championship return leg or any conditional postponement. Secondary December 20/27 claims are not promoted. Prior September 27 provider matching establishes a fixture slice only. The January 1–December 31 template is removed; Clausura is distinct. NO PROPOSITION WAGERS and ESPN hold remain unchanged.",
-      "progress_kind": "first-time-unresolved",
-      "season_edition": "2026 Liga Bantrab Apertura",
+      "finding": "The league’s senior Final Vuelta match record dates Municipal–Xelajú 1–1 to December 20, 2026. Its current title announcement explicitly identifies Categoría Mayor Apertura 2026 and the completed 3–2 aggregate championship. Retain the July 24 first fixtures; do not use reserve or Clausura records.",
+      "progress_kind": "triggered-recheck",
+      "season_edition": "2026 Liga Bantrab Apertura men",
       "gender_division": "Senior men’s Guatemala top-flight Apertura, not reserve or Clausura",
       "season_start_date": "2026-07-24",
-      "season_end_date": null,
-      "endpoint_type": "full championship return leg/conditional endpoint not established",
-      "missing_fact": "Official exact Apertura 2026 championship return-leg date and any conditional later final date.",
-      "next_action": "Await or supply the league’s identifiable full Liguilla calendar including conditional final; preserve the verified July 24 opening.",
+      "season_end_date": "2026-12-20",
+      "endpoint_type": "actual championship final return leg",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
       "revisit_trigger": "Identifiable new official edition-specific schedule/revision, or new user-supplied official evidence.",
-      "regular_season_end_context": "2026-11-28"
+      "regular_season_end_context": "2026-11-28",
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2026 Liga Bantrab Apertura",
+          "season_start_date": "2026-07-24",
+          "season_end_date": null,
+          "endpoint_type": "full championship return leg/conditional endpoint not established",
+          "official_url": "https://ligagt.org/calendar/calendarioactual/",
+          "finding": "The league’s own senior Mayor calendar has Jornada 1 Antigua GFC–Marquense and Municipal–Mixco on July 24, 2026, before the secondary July 25 claim. The regular-season table extends to Jornada 22 November 28; it does not establish the championship return leg or any conditional postponement. Secondary December 20/27 claims are not promoted. Prior September 27 provider matching establishes a fixture slice only. The January 1–December 31 template is removed; Clausura is distinct. NO PROPOSITION WAGERS and ESPN hold remain unchanged.",
+          "missing_fact": "Official exact Apertura 2026 championship return-leg date and any conditional later final date.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": "2026-07-24",
+          "map_end_date": null
+        }
+      ]
     },
     {
       "key": "soccer-honduras-honduran-cup-men",
@@ -10563,30 +10692,47 @@
       "country": "Mexico",
       "catalog_event": "Liga MX Femenil | Women",
       "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
-      "evidence_verified_at": "2026-11-06",
-      "official_url": "https://www.rayados.com/es/noticias/21519/descubre-el-calendario-de-rayadas-y-el-nuevo-formato-de-la-liga-para-el-apertura-2026",
+      "reviewed_at": "2026-12-25",
+      "evidence_verified_at": "2026-12-25",
+      "official_url": "https://ligafemenil.mx/",
       "evidence_urls": [
         "https://www.rayados.com/es/noticias/21519/descubre-el-calendario-de-rayadas-y-el-nuevo-formato-de-la-liga-para-el-apertura-2026",
         "https://ligamx.net/cancha/calendarios",
-        "https://cldrsrcs.apilmx.com/v1/docs/Calendarios/9_LIGA_MX_FEMENIL/224_LIGA_MX_FEMENIL_20260728212527.pdf"
+        "https://cldrsrcs.apilmx.com/v1/docs/Calendarios/9_LIGA_MX_FEMENIL/224_LIGA_MX_FEMENIL_20260728212527.pdf",
+        "https://ligafemenil.mx/"
       ],
-      "finding": "Monterrey’s July 23 primary club publication defines the new two-group Apertura format, its August 1 first match, November 11–16 quarterfinals, December 9/10 and 12/13 semifinals, and December 16/17 first final leg plus December 19 OR 20 return leg. Those are alternatives, not an exact December 20 final or an opener for the whole league. The league’s linked PDF returned 403 and women’s homepage timed out; no alternate CDN/host bypass. The January–May/July–November generic template is removed.",
-      "progress_kind": "first-time-unresolved",
+      "finding": "The current official Liga Femenil homepage labels Apertura 2026, FINAL VUELTA, December 22, FINALIZADO, América–Rayadas 3–3 and the completed 7–5 aggregate final. This exact league result replaces the earlier club planning alternatives December 19/20. The earliest whole-league fixture remains unverified; no 2027 season is inferred.",
+      "progress_kind": "triggered-recheck",
       "season_edition": "2026 Liga Femenil BBVA Apertura",
       "gender_division": "Senior women’s Mexican top-flight Apertura, not men or youth",
       "season_start_date": null,
-      "season_end_date": null,
-      "endpoint_type": "alternative championship return-leg days, not exact final",
-      "missing_fact": "Exact earliest whole-league Apertura 2026 fixture and exact final return-leg day within December 19/20.",
-      "next_action": "Await or supply an identifiable official exact opening-round/full final calendar through an authorized route; retain alternative days explicitly.",
+      "season_end_date": "2026-12-22",
+      "endpoint_type": "actual championship final return leg; whole-league opener unresolved",
+      "missing_fact": "Exact earliest whole-league Apertura 2026 fixture, rather than Monterrey’s own first match.",
+      "next_action": "Recheck the remaining missing fact against an identifiable official exact-edition publication.",
       "revisit_trigger": "Identifiable new official edition-specific schedule/revision, or new user-supplied official evidence.",
-      "final_alternative_dates": [
-        "2026-12-19",
-        "2026-12-20"
-      ],
       "club_opening_context": "2026-08-01",
-      "publication_date": "2026-07-23"
+      "publication_date": "2026-07-23",
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2026 Liga Femenil BBVA Apertura",
+          "season_start_date": null,
+          "season_end_date": null,
+          "endpoint_type": "alternative championship return-leg days, not exact final",
+          "official_url": "https://www.rayados.com/es/noticias/21519/descubre-el-calendario-de-rayadas-y-el-nuevo-formato-de-la-liga-para-el-apertura-2026",
+          "finding": "Monterrey’s July 23 primary club publication defines the new two-group Apertura format, its August 1 first match, November 11–16 quarterfinals, December 9/10 and 12/13 semifinals, and December 16/17 first final leg plus December 19 OR 20 return leg. Those are alternatives, not an exact December 20 final or an opener for the whole league. The league’s linked PDF returned 403 and women’s homepage timed out; no alternate CDN/host bypass. The January–May/July–November generic template is removed.",
+          "missing_fact": "Exact earliest whole-league Apertura 2026 fixture and exact final return-leg day within December 19/20.",
+          "final_alternative_dates": [
+            "2026-12-19",
+            "2026-12-20"
+          ],
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": null
+        }
+      ]
     },
     {
       "key": "soccer-mexico-liga-mx-men",
@@ -11789,24 +11935,26 @@
       "sport": "Soccer",
       "country": "Uzbekistan",
       "catalog_event": "Uzbekistan Cup | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-27",
+      "evidence_verified_at": "2026-12-25",
       "original_evidence_verified_at": "2026-09-27",
-      "official_url": "https://pfl.uz/en/match/4480",
+      "official_url": "https://pfl.uz/news/navbahor-lokomotiv-final-chiptalari-8-dekabr-kuni-sotuvga-chiqadi",
       "evidence_urls": [
-        "https://pfl.uz/en/match/4480"
+        "https://pfl.uz/en/match/4480",
+        "https://pfl.uz/news/navbahor-lokomotiv-final-chiptalari-8-dekabr-kuni-sotuvga-chiqadi",
+        "https://pfl.uz/news/lokomotiv-ozbekiston-kubogi-sohibi"
       ],
-      "finding": "Reconciliation of prior country/phase review in PROJECT_CONTROL.md, matching source configuration and the season map; no new complete calendar or triggered repeat review. PFL records a March 22 Uzbekistan Cup qualification match; its revised calendar allocates May to Cup play and refers to December semifinals. Exact final and lower-tier eligibility remain unverified. PFL's 2026 Cup API lists four October quarterfinal pairings, but their 19:00Z timestamps render at midnight in Uzbekistan and the venues are absent; the September 16 publisher announcement gives only an October 20–21 date range. Earlier rounds include lower-tier participants, so athlete eligibility also requires review. Do not publish the API placeholders as exact kickoff cards; unattended ingestion remains a gap.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "finding": "PFL’s December 7 ticket notice fixes the Navbahor–Lokomotiv final at Paxtakor for December 10, 2026, and its December 10 title report confirms Lokomotiv won the 2026 Cup. This resolves the later November 24 conditional December 10/16 planning scenarios. Retain the March 22 qualification opener; lower-tier athlete eligibility and the fixture adapter gap remain independent.",
+      "progress_kind": "triggered-recheck",
       "season_edition": "2026 senior Uzbekistan Cup",
       "gender_division": "Senior men’s exact approved Uzbekistan Cup | Men",
       "season_start_date": "2026-03-22",
-      "season_end_date": null,
-      "endpoint_type": "Prior partial exact-scope evidence; full endpoint not established",
-      "missing_fact": "Exact full final after March 22 qualification; December semifinal planning and midnight API placeholders are not the championship endpoint.",
-      "next_action": "Preserve this reviewed disposition and all publisher, age, approval and market holds; reopen only for an identifiable new official edition publication/revision or new user-supplied evidence.",
+      "season_end_date": "2026-12-10",
+      "endpoint_type": "actual senior men’s cup final",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
       "revisit_trigger": "Identifiable new official edition-specific publication/revision or new user-supplied evidence.",
       "prior_evidence_locations": [
         "PROJECT_CONTROL.md",
@@ -11816,7 +11964,23 @@
         "season_window": "March 22, 2026 qualifying start; final pending",
         "season_start_date": "2026-03-22",
         "season_window_complete": false
-      }
+      },
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2026 senior Uzbekistan Cup",
+          "season_start_date": "2026-03-22",
+          "season_end_date": null,
+          "endpoint_type": "Prior partial exact-scope evidence; full endpoint not established",
+          "official_url": "https://pfl.uz/en/match/4480",
+          "finding": "Reconciliation of prior country/phase review in PROJECT_CONTROL.md, matching source configuration and the season map; no new complete calendar or triggered repeat review. PFL records a March 22 Uzbekistan Cup qualification match; its revised calendar allocates May to Cup play and refers to December semifinals. Exact final and lower-tier eligibility remain unverified. PFL's 2026 Cup API lists four October quarterfinal pairings, but their 19:00Z timestamps render at midnight in Uzbekistan and the venues are absent; the September 16 publisher announcement gives only an October 20–21 date range. Earlier rounds include lower-tier participants, so athlete eligibility also requires review. Do not publish the API placeholders as exact kickoff cards; unattended ingestion remains a gap.",
+          "missing_fact": "Exact full final after March 22 qualification; December semifinal planning and midnight API placeholders are not the championship endpoint.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": "2026-03-22",
+          "map_end_date": null
+        }
+      ]
     },
     {
       "key": "soccer-wales-welsh-league-cup-men",
@@ -12281,22 +12445,23 @@
       "sport": "Volleyball",
       "country": "Brazil",
       "catalog_event": "Brazilian Supercopa | Men",
-      "status": "manual-verification-needed",
-      "reviewed_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-26",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
+      "evidence_verified_at": "2026-12-25",
       "official_url": "https://cbv.com.br/volei-de-quadra/supercopa",
       "evidence_urls": [
-        "https://cbv.com.br/volei-de-quadra/supercopa"
+        "https://cbv.com.br/volei-de-quadra/supercopa",
+        "https://cbv.com.br/noticias/volei-de-quadra/2026-10-24/sada-cruzeiro-conquista-o-oitavo-titulo-da-supercopa-masculina"
       ],
-      "finding": "Reconciliation of prior exact competition review in PROJECT_CONTROL.md and the season map; no new calendar or repeated publisher research. Reported 2026 date and venue: https://jc.uol.com.br/blog-do-torcedor/volei/2026/09/17/supercopa-masculina-de-volei-2026-sera-disputada-em-sao-jose-veja-data-horario-e-finalistas.html. CBV’s direct Supercopa page https://cbv.com.br/volei-de-quadra/supercopa still displays 2025 finals. This is a calendar hold, not a fixture source or new catalog approval. Reports citing CBV place the 2026 men’s Supercopa on October 23 in São José, Santa Catarina, but CBV’s public Supercopa page still displays 2025 finals. Verify the 2026 date, venue and participants against a current CBV publication and operator menu before clearing activity.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "finding": "CBV’s current Supercopa 2026 page explicitly defines one match per gender and dates the men final to 2026-10-23; its title report confirms completion. Resolve this exact completed 2026 edition’s calendar hold, without inventing a future edition or an unattended fixture adapter.",
+      "progress_kind": "triggered-recheck",
       "season_edition": "2026 Brazilian Supercopa men",
       "gender_division": "Brazilian Supercopa | Men",
-      "season_start_date": null,
-      "season_end_date": null,
-      "endpoint_type": "Exact current full boundaries not established",
-      "missing_fact": "Direct current CBV confirmation of the reported October 23 São José men’s final date, division, pairing and venue; prior accessible page still showed 2025.",
-      "next_action": "Supply the precise official edition-specific missing fact/conflict evidence identified in this record.",
+      "season_start_date": "2026-10-23",
+      "season_end_date": "2026-10-23",
+      "endpoint_type": "actual single-match opener and championship final",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
       "revisit_trigger": "Identifiable new official exact-scope publication/revision or substantive new user-supplied evidence.",
       "saved_partial_context": {
         "season_window": "2026 October 23 reported · CBV direct schedule confirmation pending",
@@ -12308,6 +12473,22 @@
       "prior_evidence_locations": [
         "PROJECT_CONTROL.md",
         "data/catalog-season-map.json"
+      ],
+      "verification_history": [
+        {
+          "status": "manual-verification-needed",
+          "season_edition": "2026 Brazilian Supercopa men",
+          "season_start_date": null,
+          "season_end_date": null,
+          "endpoint_type": "Exact current full boundaries not established",
+          "official_url": "https://cbv.com.br/volei-de-quadra/supercopa",
+          "finding": "Reconciliation of prior exact competition review in PROJECT_CONTROL.md and the season map; no new calendar or repeated publisher research. Reported 2026 date and venue: https://jc.uol.com.br/blog-do-torcedor/volei/2026/09/17/supercopa-masculina-de-volei-2026-sera-disputada-em-sao-jose-veja-data-horario-e-finalistas.html. CBV’s direct Supercopa page https://cbv.com.br/volei-de-quadra/supercopa still displays 2025 finals. This is a calendar hold, not a fixture source or new catalog approval. Reports citing CBV place the 2026 men’s Supercopa on October 23 in São José, Santa Catarina, but CBV’s public Supercopa page still displays 2025 finals. Verify the 2026 date, venue and participants against a current CBV publication and operator menu before clearing activity.",
+          "missing_fact": "Direct current CBV confirmation of the reported October 23 São José men’s final date, division, pairing and venue; prior accessible page still showed 2025.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": null
+        }
       ]
     },
     {
@@ -12315,22 +12496,23 @@
       "sport": "Volleyball",
       "country": "Brazil",
       "catalog_event": "Brazilian Supercopa | Women",
-      "status": "manual-verification-needed",
-      "reviewed_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-26",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
+      "evidence_verified_at": "2026-12-25",
       "official_url": "https://cbv.com.br/volei-de-quadra/supercopa",
       "evidence_urls": [
-        "https://cbv.com.br/volei-de-quadra/supercopa"
+        "https://cbv.com.br/volei-de-quadra/supercopa",
+        "https://cbv.com.br/noticias/volei-de-quadra/2026-10-17/osasco-sao-cristovao-saude-vence-dentil-praia-clube-e-fica-com-o-titulo-da-supercopa"
       ],
-      "finding": "Reconciliation of prior exact competition review in PROJECT_CONTROL.md and the season map; no new calendar or repeated publisher research. Reported 2026 date and venue: https://ge.globo.com/ma/volei/noticia/2026/08/12/cbv-confirma-supercopa-feminina-entre-praia-clube-e-osasco-em-sao-luis.ghtml. CBV’s direct Supercopa page https://cbv.com.br/volei-de-quadra/supercopa still displays 2025 finals. This is a calendar hold, not a fixture source or new catalog approval. Reports citing CBV place the 2026 women’s Supercopa on October 16 in São Luís, Maranhão, but CBV’s public Supercopa page still displays 2025 finals. Verify the 2026 date, venue and participants against a current CBV publication and operator menu before clearing activity.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "finding": "CBV’s current Supercopa 2026 page explicitly defines one match per gender and dates the women final to 2026-10-16; its title report confirms completion. Resolve this exact completed 2026 edition’s calendar hold, without inventing a future edition or an unattended fixture adapter.",
+      "progress_kind": "triggered-recheck",
       "season_edition": "2026 Brazilian Supercopa women",
       "gender_division": "Brazilian Supercopa | Women",
-      "season_start_date": null,
-      "season_end_date": null,
-      "endpoint_type": "Exact current full boundaries not established",
-      "missing_fact": "Direct current CBV confirmation of the reported October 16 São Luís women’s final date, division, pairing and venue; prior accessible page still showed 2025.",
-      "next_action": "Supply the precise official edition-specific missing fact/conflict evidence identified in this record.",
+      "season_start_date": "2026-10-16",
+      "season_end_date": "2026-10-16",
+      "endpoint_type": "actual single-match opener and championship final",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
       "revisit_trigger": "Identifiable new official exact-scope publication/revision or substantive new user-supplied evidence.",
       "saved_partial_context": {
         "season_window": "2026 October 16 reported · CBV direct schedule confirmation pending",
@@ -12342,6 +12524,22 @@
       "prior_evidence_locations": [
         "PROJECT_CONTROL.md",
         "data/catalog-season-map.json"
+      ],
+      "verification_history": [
+        {
+          "status": "manual-verification-needed",
+          "season_edition": "2026 Brazilian Supercopa women",
+          "season_start_date": null,
+          "season_end_date": null,
+          "endpoint_type": "Exact current full boundaries not established",
+          "official_url": "https://cbv.com.br/volei-de-quadra/supercopa",
+          "finding": "Reconciliation of prior exact competition review in PROJECT_CONTROL.md and the season map; no new calendar or repeated publisher research. Reported 2026 date and venue: https://ge.globo.com/ma/volei/noticia/2026/08/12/cbv-confirma-supercopa-feminina-entre-praia-clube-e-osasco-em-sao-luis.ghtml. CBV’s direct Supercopa page https://cbv.com.br/volei-de-quadra/supercopa still displays 2025 finals. This is a calendar hold, not a fixture source or new catalog approval. Reports citing CBV place the 2026 women’s Supercopa on October 16 in São Luís, Maranhão, but CBV’s public Supercopa page still displays 2025 finals. Verify the 2026 date, venue and participants against a current CBV publication and operator menu before clearing activity.",
+          "missing_fact": "Direct current CBV confirmation of the reported October 16 São Luís women’s final date, division, pairing and venue; prior accessible page still showed 2025.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": null
+        }
       ]
     },
     {
@@ -12350,22 +12548,23 @@
       "country": "Brazil",
       "catalog_event": "Superliga Masculina | Men",
       "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-26",
-      "official_url": "https://cbv.com.br/noticias/volei-de-quadra/2026-08-13/cbv-reune-clubes-da-superliga-masculina-para-alinhar-detalhes-da-temporada-2026-2027",
+      "reviewed_at": "2026-12-25",
+      "evidence_verified_at": "2026-12-25",
+      "official_url": "https://cbv.com.br/noticias/volei-de-quadra/2026-10-23/superliga-masculina-26-27-tera-inicio-neste-sabado",
       "evidence_urls": [
         "https://cbv.com.br/noticias/volei-de-quadra/2026-08-13/cbv-reune-clubes-da-superliga-masculina-para-alinhar-detalhes-da-temporada-2026-2027",
-        "https://cbv.com.br/volei-de-quadra/superliga-a-masculina"
+        "https://cbv.com.br/volei-de-quadra/superliga-a-masculina",
+        "https://cbv.com.br/noticias/volei-de-quadra/2026-10-23/superliga-masculina-26-27-tera-inicio-neste-sabado"
       ],
-      "finding": "Reconciliation of prior exact competition review in PROJECT_CONTROL.md and the season map; no new calendar or repeated publisher research. CBV 2026–27 club meeting confirms the competition, while the division calendar remains on the 2025–26 edition; 2026–27 dates are unpublished CBV confirms the 2026–27 Superliga Masculina competition and discussed its calendar with clubs, but its public division page still displays 2025–26. No exact 2026–27 start, end, or fixture calendar is verified. Do not reuse last season or a generic October–May window; check the operator menu and CBV before clearing activity.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "finding": "CBV’s edition-specific opening-round announcement explicitly establishes 2026-10-24 as the 2026/27 Superliga Masculina opener. The current division page identifies Temporada 26/27; the stale 2025/26 calendar rationale no longer applies. No exact full championship endpoint was verified. Preserve the calendar hold for that missing endpoint and keep the unattended fixture adapter gap.",
+      "progress_kind": "triggered-recheck",
       "season_edition": "2026/27 Superliga Masculina",
       "gender_division": "Superliga Masculina | Men",
-      "season_start_date": null,
+      "season_start_date": "2026-10-24",
       "season_end_date": null,
-      "endpoint_type": "Exact current full boundaries not established",
-      "missing_fact": "Exact current 2026/27 opening and full championship playoff/last possible deciding-game endpoint; prior public division calendar was 2025/26.",
-      "next_action": "Preserve this disposition and reopen only for an identifiable new official edition-specific calendar/revision or new substantive user evidence.",
+      "endpoint_type": "official published opener; championship endpoint unresolved",
+      "missing_fact": "Exact full 2026/27 championship final or last possible deciding-game endpoint.",
+      "next_action": "Recheck the remaining missing fact against an identifiable official exact-edition publication.",
       "revisit_trigger": "Identifiable new official exact-scope publication/revision or substantive new user-supplied evidence.",
       "saved_partial_context": {
         "season_window": "2026–27 season dates pending official CBV publication",
@@ -12377,6 +12576,22 @@
       "prior_evidence_locations": [
         "PROJECT_CONTROL.md",
         "data/catalog-season-map.json"
+      ],
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2026/27 Superliga Masculina",
+          "season_start_date": null,
+          "season_end_date": null,
+          "endpoint_type": "Exact current full boundaries not established",
+          "official_url": "https://cbv.com.br/noticias/volei-de-quadra/2026-08-13/cbv-reune-clubes-da-superliga-masculina-para-alinhar-detalhes-da-temporada-2026-2027",
+          "finding": "Reconciliation of prior exact competition review in PROJECT_CONTROL.md and the season map; no new calendar or repeated publisher research. CBV 2026–27 club meeting confirms the competition, while the division calendar remains on the 2025–26 edition; 2026–27 dates are unpublished CBV confirms the 2026–27 Superliga Masculina competition and discussed its calendar with clubs, but its public division page still displays 2025–26. No exact 2026–27 start, end, or fixture calendar is verified. Do not reuse last season or a generic October–May window; check the operator menu and CBV before clearing activity.",
+          "missing_fact": "Exact current 2026/27 opening and full championship playoff/last possible deciding-game endpoint; prior public division calendar was 2025/26.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": null
+        }
       ]
     },
     {
@@ -12385,22 +12600,23 @@
       "country": "Brazil",
       "catalog_event": "Superliga Feminina | Women",
       "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-26",
-      "official_url": "https://cbv.com.br/noticias/volei-de-quadra/2026-08-05/com-anuncio-de-transmissao-de-pelo-menos-um-jogo-por-rodada-na-getv-cbv-reune-clubes-da-superliga-feminina-para-alinhamento-da-temporada-2026-2027",
+      "reviewed_at": "2026-12-25",
+      "evidence_verified_at": "2026-12-25",
+      "official_url": "https://cbv.com.br/noticias/volei-de-quadra/2026-10-16/superliga-feminina-2026-2027-comeca-neste-sabado",
       "evidence_urls": [
         "https://cbv.com.br/noticias/volei-de-quadra/2026-08-05/com-anuncio-de-transmissao-de-pelo-menos-um-jogo-por-rodada-na-getv-cbv-reune-clubes-da-superliga-feminina-para-alinhamento-da-temporada-2026-2027",
-        "https://cbv.com.br/volei-de-quadra/superliga-a-feminina"
+        "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
+        "https://cbv.com.br/noticias/volei-de-quadra/2026-10-16/superliga-feminina-2026-2027-comeca-neste-sabado"
       ],
-      "finding": "Reconciliation of prior exact competition review in PROJECT_CONTROL.md and the season map; no new calendar or repeated publisher research. CBV 2026–27 club meeting confirms the competition, while the division calendar remains on the 2025–26 edition; 2026–27 dates are unpublished CBV confirms the 2026–27 Superliga Feminina competition and discussed its calendar with clubs, but its public division page still displays 2025–26. No exact 2026–27 start, end, or fixture calendar is verified. Do not reuse last season or a generic October–May window; check the operator menu and CBV before clearing activity.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "finding": "CBV’s edition-specific opening-round announcement explicitly establishes 2026-10-17 as the 2026/27 Superliga Feminina opener. The current division page identifies Temporada 26/27; the stale 2025/26 calendar rationale no longer applies. No exact full championship endpoint was verified. Preserve the calendar hold for that missing endpoint and keep the unattended fixture adapter gap.",
+      "progress_kind": "triggered-recheck",
       "season_edition": "2026/27 Superliga Feminina",
       "gender_division": "Superliga Feminina | Women",
-      "season_start_date": null,
+      "season_start_date": "2026-10-17",
       "season_end_date": null,
-      "endpoint_type": "Exact current full boundaries not established",
-      "missing_fact": "Exact current 2026/27 opening and full championship playoff/last possible deciding-game endpoint; prior public division calendar was 2025/26.",
-      "next_action": "Preserve this disposition and reopen only for an identifiable new official edition-specific calendar/revision or new substantive user evidence.",
+      "endpoint_type": "official published opener; championship endpoint unresolved",
+      "missing_fact": "Exact full 2026/27 championship final or last possible deciding-game endpoint.",
+      "next_action": "Recheck the remaining missing fact against an identifiable official exact-edition publication.",
       "revisit_trigger": "Identifiable new official exact-scope publication/revision or substantive new user-supplied evidence.",
       "saved_partial_context": {
         "season_window": "2026–27 season dates pending official CBV publication",
@@ -12412,6 +12628,22 @@
       "prior_evidence_locations": [
         "PROJECT_CONTROL.md",
         "data/catalog-season-map.json"
+      ],
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2026/27 Superliga Feminina",
+          "season_start_date": null,
+          "season_end_date": null,
+          "endpoint_type": "Exact current full boundaries not established",
+          "official_url": "https://cbv.com.br/noticias/volei-de-quadra/2026-08-05/com-anuncio-de-transmissao-de-pelo-menos-um-jogo-por-rodada-na-getv-cbv-reune-clubes-da-superliga-feminina-para-alinhamento-da-temporada-2026-2027",
+          "finding": "Reconciliation of prior exact competition review in PROJECT_CONTROL.md and the season map; no new calendar or repeated publisher research. CBV 2026–27 club meeting confirms the competition, while the division calendar remains on the 2025–26 edition; 2026–27 dates are unpublished CBV confirms the 2026–27 Superliga Feminina competition and discussed its calendar with clubs, but its public division page still displays 2025–26. No exact 2026–27 start, end, or fixture calendar is verified. Do not reuse last season or a generic October–May window; check the operator menu and CBV before clearing activity.",
+          "missing_fact": "Exact current 2026/27 opening and full championship playoff/last possible deciding-game endpoint; prior public division calendar was 2025/26.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": null
+        }
       ]
     },
     {
@@ -14917,24 +15149,26 @@
       "country": "Europe / England",
       "catalog_event": "AIG Women’s Open",
       "gender_division": "AIG Women’s Open",
-      "season_edition": "2027",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "season_edition": "2027 AIG Women’s Open",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-27",
+      "evidence_verified_at": "2026-12-25",
       "original_evidence_verified_at": "2026-09-27",
-      "official_url": "https://www.aigwomensopen.com/royal-st-georges-2027",
+      "official_url": "https://www.aigwomensopen.com/tickets-and-hospitality/tickets/faqs",
       "evidence_urls": [
-        "https://www.aigwomensopen.com/royal-st-georges-2027"
+        "https://www.aigwomensopen.com/royal-st-georges-2027",
+        "https://www.aigwomensopen.com/tickets-and-hospitality/tickets/faqs",
+        "https://www.aigwomensopen.com/news/2026/10/key-info-royal-st-georges-sandwich-2027"
       ],
-      "season_start_date": null,
+      "season_start_date": "2027-07-29",
       "season_end_date": "2027-08-01",
-      "endpoint_type": "Scheduled championship final or final competition day",
-      "finding": "Reconciliation of prior exact-edition season-map/source evidence and repository checkpoints; no repeated publisher research or newly resolved calendar. Organizer-published 2027 event window; no tee time or pairing adapter",
-      "missing_fact": "Exact first competitive championship round/match, distinct from the saved organizer event/practice week opening; retain published final day and event-week context.",
-      "next_action": "Use an identifiable new official exact-edition publication to supply the precise missing competitive boundary; retain all source/approval safeguards.",
+      "endpoint_type": "first competitive championship round through scheduled final round",
+      "finding": "The organizer’s Royal St George’s 2027 information and current ticket FAQ explicitly identify July 29 as Championship Day One and August 1 as Day Four. July 28 is practice/pro-am, not the competitive opener; individual tee times and separately staged qualifying are not inferred.",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
       "revisit_trigger": "Identifiable new or revised official exact-edition publication or substantive new user evidence.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "progress_kind": "triggered-recheck",
       "prior_evidence_locations": [
         "data/catalog-season-map.json",
         "data/global-schedule-sources.json",
@@ -14948,7 +15182,23 @@
         "published_event_week_start": "2027-07-28",
         "published_event_week_end": "2027-08-01"
       },
-      "scope_note": "Retains the saved named-tour/competition scope, including its explicitly stated qualifying exclusions, co-sanctioned stops or team finale; no player/tee-time coverage or wagering approval inferred."
+      "scope_note": "Retains the saved named-tour/competition scope, including its explicitly stated qualifying exclusions, co-sanctioned stops or team finale; no player/tee-time coverage or wagering approval inferred.",
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2027",
+          "season_start_date": null,
+          "season_end_date": "2027-08-01",
+          "endpoint_type": "Scheduled championship final or final competition day",
+          "official_url": "https://www.aigwomensopen.com/royal-st-georges-2027",
+          "finding": "Reconciliation of prior exact-edition season-map/source evidence and repository checkpoints; no repeated publisher research or newly resolved calendar. Organizer-published 2027 event window; no tee time or pairing adapter",
+          "missing_fact": "Exact first competitive championship round/match, distinct from the saved organizer event/practice week opening; retain published final day and event-week context.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": "2027-08-01"
+        }
+      ]
     },
     {
       "key": "golf-dp-world-tour",
@@ -15211,24 +15461,25 @@
       "country": "United States",
       "catalog_event": "PGA Championship",
       "gender_division": "PGA Championship",
-      "season_edition": "2027",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "season_edition": "2027 PGA Championship",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-27",
+      "evidence_verified_at": "2026-12-25",
       "original_evidence_verified_at": "2026-09-27",
-      "official_url": "https://www.pgachampionship.com/news-media/articles/limited-corporate-hospitality-offerings-remain-for-2027-pga-championship-at-fields-ranch-east-at-pga-frisco",
+      "official_url": "https://www.pgachampionship.com/tickets",
       "evidence_urls": [
-        "https://www.pgachampionship.com/news-media/articles/limited-corporate-hospitality-offerings-remain-for-2027-pga-championship-at-fields-ranch-east-at-pga-frisco"
+        "https://www.pgachampionship.com/news-media/articles/limited-corporate-hospitality-offerings-remain-for-2027-pga-championship-at-fields-ranch-east-at-pga-frisco",
+        "https://www.pgachampionship.com/tickets"
       ],
-      "season_start_date": null,
+      "season_start_date": "2027-05-20",
       "season_end_date": "2027-05-23",
-      "endpoint_type": "Scheduled championship final or final competition day",
-      "finding": "Reconciliation of prior exact-edition season-map/source evidence and repository checkpoints; no repeated publisher research or newly resolved calendar. Organizer-published 2027 event window; no tee time or pairing adapter",
-      "missing_fact": "Exact first competitive championship round/match, distinct from the saved organizer event/practice week opening; retain published final day and event-week context.",
-      "next_action": "Use an identifiable new official exact-edition publication to supply the precise missing competitive boundary; retain all source/approval safeguards.",
+      "endpoint_type": "first competitive championship round through scheduled final round",
+      "finding": "PGA’s 2027 ticket page explicitly separates Monday–Wednesday practice from Thursday–Sunday championship rounds within its May 17–23, 2027 week at PGA Frisco. Normalizing that Thursday gives May 20, not the May 17 practice-week opening. Retain May 23 as the published scheduled final day; no individual tee times are inferred.",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
       "revisit_trigger": "Identifiable new or revised official exact-edition publication or substantive new user evidence.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "progress_kind": "triggered-recheck",
       "prior_evidence_locations": [
         "data/catalog-season-map.json",
         "data/global-schedule-sources.json",
@@ -15242,7 +15493,24 @@
         "published_event_week_start": "2027-05-17",
         "published_event_week_end": "2027-05-23"
       },
-      "scope_note": "Retains the saved named-tour/competition scope, including its explicitly stated qualifying exclusions, co-sanctioned stops or team finale; no player/tee-time coverage or wagering approval inferred."
+      "scope_note": "Retains the saved named-tour/competition scope, including its explicitly stated qualifying exclusions, co-sanctioned stops or team finale; no player/tee-time coverage or wagering approval inferred.",
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2027",
+          "season_start_date": null,
+          "season_end_date": "2027-05-23",
+          "endpoint_type": "Scheduled championship final or final competition day",
+          "official_url": "https://www.pgachampionship.com/news-media/articles/limited-corporate-hospitality-offerings-remain-for-2027-pga-championship-at-fields-ranch-east-at-pga-frisco",
+          "finding": "Reconciliation of prior exact-edition season-map/source evidence and repository checkpoints; no repeated publisher research or newly resolved calendar. Organizer-published 2027 event window; no tee time or pairing adapter",
+          "missing_fact": "Exact first competitive championship round/match, distinct from the saved organizer event/practice week opening; retain published final day and event-week context.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": "2027-05-23"
+        }
+      ],
+      "date_normalization": "Thursday in the explicitly published May 17–23, 2027 championship week = 2027-05-20"
     },
     {
       "key": "golf-pga-tour",
@@ -15287,24 +15555,25 @@
       "country": "United States",
       "catalog_event": "Ryder Cup",
       "gender_division": "Ryder Cup",
-      "season_edition": "2027",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "season_edition": "2027 Ryder Cup",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-27",
+      "evidence_verified_at": "2026-12-25",
       "original_evidence_verified_at": "2026-09-27",
-      "official_url": "https://www.rydercup.com/2027",
+      "official_url": "https://www.rydercup.com/news-media/dates-announced-for-the-2027-ryder-cup",
       "evidence_urls": [
-        "https://www.rydercup.com/2027"
+        "https://www.rydercup.com/2027",
+        "https://www.rydercup.com/news-media/dates-announced-for-the-2027-ryder-cup"
       ],
-      "season_start_date": null,
+      "season_start_date": "2027-09-17",
       "season_end_date": "2027-09-19",
-      "endpoint_type": "Scheduled championship final or final competition day",
-      "finding": "Reconciliation of prior exact-edition season-map/source evidence and repository checkpoints; no repeated publisher research or newly resolved calendar. Organizer-published 2027 event window; no tee time or pairing adapter",
-      "missing_fact": "Exact first competitive championship round/match, distinct from the saved organizer event/practice week opening; retain published final day and event-week context.",
-      "next_action": "Use an identifiable new official exact-edition publication to supply the precise missing competitive boundary; retain all source/approval safeguards.",
+      "endpoint_type": "first competitive team match day through scheduled concluding day",
+      "finding": "Ryder Cup Europe’s edition-specific announcement distinguishes September 13–16 build-up days from competition September 17–19, 2027 at Adare Manor. Set the competitive opener to September 17 and preserve the published September 19 end; no individual match pairings are supplied.",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
       "revisit_trigger": "Identifiable new or revised official exact-edition publication or substantive new user evidence.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "progress_kind": "triggered-recheck",
       "prior_evidence_locations": [
         "data/catalog-season-map.json",
         "data/global-schedule-sources.json",
@@ -15318,7 +15587,23 @@
         "published_event_week_start": "2027-09-13",
         "published_event_week_end": "2027-09-19"
       },
-      "scope_note": "Retains the saved named-tour/competition scope, including its explicitly stated qualifying exclusions, co-sanctioned stops or team finale; no player/tee-time coverage or wagering approval inferred."
+      "scope_note": "Retains the saved named-tour/competition scope, including its explicitly stated qualifying exclusions, co-sanctioned stops or team finale; no player/tee-time coverage or wagering approval inferred.",
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2027",
+          "season_start_date": null,
+          "season_end_date": "2027-09-19",
+          "endpoint_type": "Scheduled championship final or final competition day",
+          "official_url": "https://www.rydercup.com/2027",
+          "finding": "Reconciliation of prior exact-edition season-map/source evidence and repository checkpoints; no repeated publisher research or newly resolved calendar. Organizer-published 2027 event window; no tee time or pairing adapter",
+          "missing_fact": "Exact first competitive championship round/match, distinct from the saved organizer event/practice week opening; retain published final day and event-week context.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": "2027-09-19"
+        }
+      ]
     },
     {
       "key": "golf-tgl",
@@ -17488,25 +17773,26 @@
       "country": "England",
       "catalog_event": "Players Cup | Women",
       "gender_division": "Players Cup | Women",
-      "season_edition": "2026/27",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "season_edition": "2026/27 Subway Players Cup women",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-26",
+      "evidence_verified_at": "2026-12-25",
       "original_evidence_verified_at": "2026-09-26",
-      "official_url": "https://www.wslfootball.com/news/the-2026-27-fixtures-are-out",
+      "official_url": "https://www.wslfootball.com/news/brentford-to-host-first-ever-subway-players-cup-final",
       "evidence_urls": [
         "https://www.wslfootball.com/news/the-2026-27-fixtures-are-out",
-        "https://www.wslfootball.com/fixtures/players-cup"
+        "https://www.wslfootball.com/fixtures/players-cup",
+        "https://www.wslfootball.com/news/brentford-to-host-first-ever-subway-players-cup-final"
       ],
       "season_start_date": "2026-09-23",
-      "season_end_date": null,
-      "endpoint_type": "Published finals/final-round weekend, exact last competition day unverified",
-      "finding": "Reconciliation of prior exact-key evidence in the saved season map, governing-source mapping and repository country/fixture checkpoints; no repeat research or newly resolved calendar. Official WSL Football 2026-27 fixture dates and competition calendar. The final is published for the March 13–14 weekend. ",
-      "missing_fact": "Exact final/last match day within the published two-day final or final-round weekend; its second day is not independently established as the actual endpoint.",
-      "next_action": "Supply the direct official exact-edition publication for the missing boundaries described above; retain source and approval assignments.",
+      "season_end_date": "2027-03-14",
+      "endpoint_type": "scheduled championship final",
+      "finding": "WSL Football’s December 17 announcement fixes the inaugural 2026/27 Subway Players Cup final for March 14, 2027 at Brentford. This selects the exact day from the March 13–14 weekend; retain the established September 23 opener.",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
       "revisit_trigger": "Identifiable new or revised official exact-edition calendar, or substantive new user evidence.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "progress_kind": "triggered-recheck",
       "prior_evidence_locations": [
         "data/catalog-season-map.json",
         "data/soccer-uefa-domestic-sources.json",
@@ -17520,7 +17806,23 @@
       "saved_partial_context": {
         "published_final_weekend_end": "2027-03-14",
         "published_calendar": "September 23, 2026–March 14, 2027"
-      }
+      },
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2026/27",
+          "season_start_date": "2026-09-23",
+          "season_end_date": null,
+          "endpoint_type": "Published finals/final-round weekend, exact last competition day unverified",
+          "official_url": "https://www.wslfootball.com/news/the-2026-27-fixtures-are-out",
+          "finding": "Reconciliation of prior exact-key evidence in the saved season map, governing-source mapping and repository country/fixture checkpoints; no repeat research or newly resolved calendar. Official WSL Football 2026-27 fixture dates and competition calendar. The final is published for the March 13–14 weekend. ",
+          "missing_fact": "Exact final/last match day within the published two-day final or final-round weekend; its second day is not independently established as the actual endpoint.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": "2026-09-23",
+          "map_end_date": null
+        }
+      ]
     },
     {
       "key": "soccer-england-premier-league-men",
@@ -20304,24 +20606,25 @@
       "country": "Spain",
       "catalog_event": "Supercopa de España Femenina | Women",
       "gender_division": "Supercopa de España Femenina | Women",
-      "season_edition": "2027",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
+      "season_edition": "2027 Supercopa de España Femenina",
+      "status": "verified-complete",
+      "reviewed_at": "2026-12-25",
       "reconciled_at": "2026-11-06",
-      "evidence_verified_at": "2026-09-29",
+      "evidence_verified_at": "2026-12-25",
       "original_evidence_verified_at": "2026-09-29",
-      "official_url": "https://rfef.es/es/noticias/repasa-las-fechas-clave-del-futbol-femenino-para-la-temporada-202627",
+      "official_url": "https://rfef.es/es/noticias/huesca-sede-de-la-supercopa-de-espana-femenina",
       "evidence_urls": [
-        "https://rfef.es/es/noticias/repasa-las-fechas-clave-del-futbol-femenino-para-la-temporada-202627"
+        "https://rfef.es/es/noticias/repasa-las-fechas-clave-del-futbol-femenino-para-la-temporada-202627",
+        "https://rfef.es/es/noticias/huesca-sede-de-la-supercopa-de-espana-femenina"
       ],
-      "season_start_date": null,
-      "season_end_date": null,
-      "endpoint_type": "Scheduled championship final or final competition day, with supported phases preserved",
-      "finding": "Reconciliation of prior edition-specific evidence and source/country investigation checkpoints; no repeat publisher research or newly resolved calendar. RFEF publishes the women's Supercopa final-four window January 19–24, 2027. Exact pairings and kickoffs are not yet established, so this remains official-window-only.",
-      "missing_fact": "Exact first competitive fixture and full final/last deciding-game day within the published weekend or tournament planning envelope; preserve published range without promoting unnumbered boundary days.",
-      "next_action": "Use an identifiable new or revised official exact-edition publication to establish the precise missing boundary; keep all publisher and compliance holds.",
+      "season_start_date": "2027-01-19",
+      "season_end_date": "2027-01-23",
+      "endpoint_type": "scheduled opener and championship final",
+      "finding": "RFEF’s December 14 edition-specific programme names Barcelona–Real Sociedad on January 19, Real Madrid–Atlético on January 20, and the final at El Alcoraz on January 23, 2027. These exact fixtures replace the January 19–24 planning envelope; no match adapter or approval is added.",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no recurring next-edition rollover.",
       "revisit_trigger": "Identifiable new/revised official exact-edition calendar or substantive new user evidence.",
-      "progress_kind": "prior-evidence-reconciliation",
+      "progress_kind": "triggered-recheck",
       "prior_evidence_locations": [
         "data/catalog-season-map.json",
         "data/soccer-uefa-domestic-sources.json",
@@ -20335,7 +20638,23 @@
       "saved_partial_context": {
         "published_competition_envelope_start": "2027-01-19",
         "published_competition_envelope_end": "2027-01-24"
-      }
+      },
+      "verification_history": [
+        {
+          "status": "awaiting-published-dates",
+          "season_edition": "2027",
+          "season_start_date": null,
+          "season_end_date": null,
+          "endpoint_type": "Scheduled championship final or final competition day, with supported phases preserved",
+          "official_url": "https://rfef.es/es/noticias/repasa-las-fechas-clave-del-futbol-femenino-para-la-temporada-202627",
+          "finding": "Reconciliation of prior edition-specific evidence and source/country investigation checkpoints; no repeat publisher research or newly resolved calendar. RFEF publishes the women's Supercopa final-four window January 19–24, 2027. Exact pairings and kickoffs are not yet established, so this remains official-window-only.",
+          "missing_fact": "Exact first competitive fixture and full final/last deciding-game day within the published weekend or tournament planning envelope; preserve published range without promoting unnumbered boundary days.",
+          "date": "2026-12-25",
+          "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+          "map_start_date": null,
+          "map_end_date": null
+        }
+      ]
     },
     {
       "key": "soccer-spain-supercopa-de-espa-a-men",
@@ -22054,6 +22373,33 @@
       "full_calendars_completed": 4,
       "partial_boundaries_verified": 3,
       "result": "Apply December 11 alert evidence; retain Chile qualification and Australian Open qualifying uncertainty. No approval or adapter changes."
+    },
+    {
+      "date": "2026-12-25",
+      "base_commit": "0f285b62b14866c9744f341f89a2e00511e58a56",
+      "keys": [
+        "soccer-spain-supercopa-de-espa-a-femenina-women",
+        "soccer-england-players-cup-women",
+        "basketball-fr-cup",
+        "basketball-cl-lnb",
+        "golf-pga-championship",
+        "golf-aig-womens-open",
+        "golf-ryder-cup",
+        "soccer-mexico-liga-mx-femenil-women",
+        "soccer-guatemala-liga-nacional-men",
+        "soccer-uruguay-campeonato-uruguayo-men",
+        "soccer-ecuador-ligapro-serie-a-men",
+        "soccer-uzbekistan-uzbekistan-cup-men",
+        "volleyball-brazil-superliga-men",
+        "volleyball-brazil-superliga-women",
+        "volleyball-brazil-supercopa-men",
+        "volleyball-brazil-supercopa-women",
+        "soccer-costa-rica-liga-fpd-men"
+      ],
+      "full_calendars_completed": 12,
+      "partial_boundaries_verified": 4,
+      "material_revisions_held": 1,
+      "result": "Apply the December 25 official-date alert. Keep Chile relegation, Liga MX Femenil opener and both Superliga championship endpoints unresolved. Withdraw Costa Rica’s old conditional endpoint pending UNAFUT corroboration. Preserve competition identities, source adapters, publisher and age safeguards."
     }
   ]
 }

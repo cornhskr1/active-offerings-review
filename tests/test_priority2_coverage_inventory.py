@@ -390,8 +390,8 @@ class Priority2CoverageInventoryTests(unittest.TestCase):
                 self.assertEqual("DOCUMENTED_HOLD", row["season_state"])
                 self.assertEqual("ADAPTER_GAP", row["coverage_state"])
                 self.assertEqual([source_id], [source["id"] for source in row["sources"]])
-                self.assertIn("dates pending official CBV publication", row["season_window"])
-                self.assertIn("still displays 2025–26", row["hold_reason"])
+                self.assertIn("2026-10-17" if suffix == "women" else "2026-10-24", row["season_window"])
+                self.assertIn("full championship endpoint remains unverified", row["hold_reason"])
                 self.assertIn("Do not reuse last season", row["hold_reason"])
                 self.assertEqual("coverage-gap", sources[source_id]["source_type"])
                 self.assertEqual(f"https://cbv.com.br/volei-de-quadra/superliga-a-{division}",
@@ -452,19 +452,19 @@ class Priority2CoverageInventoryTests(unittest.TestCase):
                 self.assertEqual(final_start, source["official_events"][0]["start_date"])
                 self.assertIn("unattended fixture adapter", source["source_note"])
 
-    def test_brazilian_supercopa_reports_remain_calendar_holds_with_adapter_gaps(self):
-        expected = {"Men": "October 23", "Women": "October 16"}
+    def test_brazilian_supercopa_completed_windows_keep_adapter_gaps(self):
+        expected = {"Men": "2026-10-23", "Women": "2026-10-16"}
         config = json.loads((ROOT / "data" / "global-schedule-sources.json").read_text(encoding="utf-8"))
         sources = {source["id"]: source for source in config["sources"]}
         for gender, date in expected.items():
             with self.subTest(gender=gender):
                 row = self.rows[("Volleyball", f"Brazilian Supercopa | {gender}")]
                 source_id = f"volleyball-brazil-supercopa-{gender.lower()}"
-                self.assertEqual("DOCUMENTED_HOLD", row["season_state"])
+                self.assertEqual("DATED_WINDOW", row["season_state"])
                 self.assertEqual("ADAPTER_GAP", row["coverage_state"])
                 self.assertEqual([source_id], [source["id"] for source in row["sources"]])
                 self.assertIn(date, row["season_window"])
-                self.assertIn("still displays 2025", row["hold_reason"])
+                self.assertNotIn("hold_reason", row)
                 self.assertEqual("coverage-gap", sources[source_id]["source_type"])
                 self.assertNotIn("official_events", sources[source_id])
 
@@ -669,7 +669,7 @@ class Priority2CoverageInventoryTests(unittest.TestCase):
         basketball = self.inventory["by_sport"]["Basketball"]
         self.assertEqual(89, basketball["identities"])
         self.assertEqual(6, basketball["no_linked_source"])
-        self.assertEqual(17, basketball["pending_dates"])
+        self.assertEqual(16, basketball["pending_dates"])
         # Newly researched recurring estimates remain partial until finals are published.
         for league in ("Basketligaen | Men", "LNB Élite | Men",
                        "Basketbol Süper Ligi (BSL) | Men",
@@ -747,7 +747,7 @@ class Priority2CoverageInventoryTests(unittest.TestCase):
         for league, source_id in dated_windows.items():
             with self.subTest(league=league):
                 row = self.rows[("Basketball", league)]
-                expected_state = "PARTIAL_WINDOW" if source_id in {"basketball-fr-cup", "basketball-gr-cup"} else "DATED_WINDOW"
+                expected_state = "PARTIAL_WINDOW" if source_id == "basketball-gr-cup" else "DATED_WINDOW"
                 self.assertEqual(expected_state, row["season_state"])
                 self.assertEqual("OFFICIAL_WINDOW_ONLY", row["coverage_state"])
                 self.assertEqual([source_id], [source["id"] for source in row["sources"]])
@@ -803,7 +803,7 @@ class Priority2CoverageInventoryTests(unittest.TestCase):
                 self.assertIn(reason, row["hold_reason"])
 
         self.assertEqual(6, self.inventory["by_sport"]["Basketball"]["no_linked_source"])
-        self.assertEqual(17, self.inventory["by_sport"]["Basketball"]["pending_dates"])
+        self.assertEqual(16, self.inventory["by_sport"]["Basketball"]["pending_dates"])
 
     def test_fifth_basketball_source_batch_uses_exact_or_descriptive_official_windows(self):
         dated_windows = {
@@ -836,7 +836,7 @@ class Priority2CoverageInventoryTests(unittest.TestCase):
         self.assertEqual("official-nbb-fixtures", nbb["sources"][0]["type"])
 
         self.assertEqual(6, self.inventory["by_sport"]["Basketball"]["no_linked_source"])
-        self.assertEqual(17, self.inventory["by_sport"]["Basketball"]["pending_dates"])
+        self.assertEqual(16, self.inventory["by_sport"]["Basketball"]["pending_dates"])
         self.assertEqual(6, sum(row["season_state"] == "DOCUMENTED_HOLD" for row in self.rows.values() if row["sport"] == "Basketball"))
 
     def test_sixth_basketball_source_batch_uses_exact_official_windows(self):
@@ -857,7 +857,7 @@ class Priority2CoverageInventoryTests(unittest.TestCase):
                 self.assertEqual("official-event-window", row["sources"][0]["type"])
 
         self.assertEqual(6, self.inventory["by_sport"]["Basketball"]["no_linked_source"])
-        self.assertEqual(17, self.inventory["by_sport"]["Basketball"]["pending_dates"])
+        self.assertEqual(16, self.inventory["by_sport"]["Basketball"]["pending_dates"])
         self.assertEqual(6, sum(row["season_state"] == "DOCUMENTED_HOLD" for row in self.rows.values() if row["sport"] == "Basketball"))
 
     def test_seventh_basketball_source_batch_closes_actionable_source_gaps(self):
@@ -882,7 +882,7 @@ class Priority2CoverageInventoryTests(unittest.TestCase):
         self.assertEqual("official-event-window", unrivaled["sources"][0]["type"])
 
         self.assertEqual(6, self.inventory["by_sport"]["Basketball"]["no_linked_source"])
-        self.assertEqual(17, self.inventory["by_sport"]["Basketball"]["pending_dates"])
+        self.assertEqual(16, self.inventory["by_sport"]["Basketball"]["pending_dates"])
         self.assertEqual(6, sum(row["season_state"] == "DOCUMENTED_HOLD" for row in self.rows.values() if row["sport"] == "Basketball"))
 
     def test_ncaa_division_one_adapters_match_the_exact_competition_scope(self):

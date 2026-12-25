@@ -26,7 +26,7 @@ class OfficialWindowActivityTests(unittest.TestCase):
                 end = datetime.date.fromisoformat(event.get("end_date") or event["start_date"])
                 if start <= review_end and end >= today:
                     current.append((event["source_id"], start, end))
-        self.assertEqual(9, len(current))
+        self.assertEqual(10, len(current))
         self.assertNotIn("basketball-euroleague", {sid for sid, _, _ in current})
         self.assertNotIn("basketball-womens-euroleague", {sid for sid, _, _ in current})
         self.assertIn("surfing-wsl-championship-tour-women", {sid for sid, _, _ in current})
