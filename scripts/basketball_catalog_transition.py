@@ -20,6 +20,9 @@ NOVEMBER_13_TRANSITION = (
     '7d5eed776f8320e42bc7be28e5988c11cc79debd1120b95c5f88b97afc6a1cb7',
     'ca441d155742ff8a4efe92dafd7fe86af79a15d216cc5e7cbbc987c268460a31',
 )
+# Reviewed December 1 labels; unchanged source/athlete evidence and screening clocks.
+# Exclude only the independently polled catalog collection time from this exact pin.
+DECEMBER_1_TRANSITION = ('7d5eed776f8320e42bc7be28e5988c11cc79debd1120b95c5f88b97afc6a1cb7', '67e16d1bc100fd914b365ac089eaaecdb373834245d440b0ee8e00b95bb1d07a', '20e97e2406737430d267f47c6a4bbdb211c078d6103eff7f1946212d0731a1ee')
 CLOCKS = ('generated_at', 'screening_date')
 PROVENANCE = ('catalog_source', 'catalog_version')
 
@@ -32,8 +35,11 @@ def proven_candidate(previous, candidate, catalog):
     """Prove the exact replacement, never normalize consumer input."""
     if not all(isinstance(value, dict) for value in (previous, candidate, catalog)):
         return None
-    if (digest(previous), digest(candidate), digest(catalog)) not in (
-            (BEFORE, AFTER, CATALOG_HASH), NOVEMBER_13_TRANSITION):
+    exact = (digest(previous), digest(candidate), digest(catalog))
+    december = (digest(previous), digest(candidate),
+                digest({k: v for k, v in catalog.items() if k != 'generated_at'}))
+    if (exact not in ((BEFORE, AFTER, CATALOG_HASH), NOVEMBER_13_TRANSITION)
+            and december != DECEMBER_1_TRANSITION):
         return None
     if any(not isinstance(previous.get(key), str) or candidate.get(key) != previous[key] for key in CLOCKS):
         return None
