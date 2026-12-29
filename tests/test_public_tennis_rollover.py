@@ -58,6 +58,25 @@ class PublicRolloverTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'retained identity'):self.stage(legacy=True)
         self.stage()
 
+    def test_delayed_release_retains_exact_age_out_on_original_generation_day(self):
+        self.stage(clock=datetime(2026,11,4,18,tzinfo=timezone.utc))
+
+    def test_delayed_release_cannot_use_publication_day_or_mismatched_clocks(self):
+        changes=[
+            # A child on the original observation date cannot age out merely
+            # because the publisher runs later.
+            lambda d:d[REG].update(generated_at='2026-10-31T17:06:00Z'),
+            lambda d:d[INTEL].update(generated_at='2026-11-01T17:07:00Z'),
+            lambda d:d[REG].update(generated_at='2026-11-05T17:06:00Z'),
+            lambda d:[doc.update(generated_at='2026-10-31T17:06:00Z') for doc in d.values()],
+            lambda d:[doc.update(generated_at='2026-10-01T00:00:00Z') for doc in d.values()],
+            lambda d:d[REG]['records'].pop(0),
+            lambda d:d[REG]['records'][0]['age_evidence']['review'].update(id='changed'),
+        ]
+        for i,change in enumerate(changes):
+            with self.subTest(i=i),self.assertRaises(ValueError):
+                self.stage(change,clock=datetime(2026,11,4,18,tzinfo=timezone.utc))
+
     def test_underage_durable_loss_duplicates_or_altered_evidence_reject_before_staging(self):
         changes=[lambda d:d[INTEL].update(live_u18_registry=[]),
                  lambda d:d[REG]['records'].pop(0),
