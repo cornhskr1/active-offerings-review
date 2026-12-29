@@ -63,7 +63,7 @@ def transports(token):
     return get,archive
 
 def _proof(proof,run_id):
-    if (not isinstance(proof,dict) or set(proof)!={'repository','current_run_id','anchor_run_id'}
+    if (not isinstance(proof,dict) or (set(proof) not in ({'repository','current_run_id','anchor_run_id'},{'repository','current_run_id','anchor_run_id','pinned_public_only'}) or ('pinned_public_only' in proof and proof['pinned_public_only'] is not True))
         or proof['repository']!=REPO or type(run_id) is not int or run_id<=0
         or type(proof['current_run_id']) is not int or proof['current_run_id']!=run_id
         or type(proof['anchor_run_id']) is not int or proof['anchor_run_id']<=0):
@@ -135,6 +135,11 @@ def restore_snapshot(proof,run_id,output:Path,*,get,get_archive,checkpoint=None,
         or run.get('head_branch')!='main' or run.get('path')!='.github/workflows/deploy-pages.yml'
         or not successful_publication(run,get('/actions/runs/'+str(anchor)+'/attempts/1/jobs?per_page=100'))):
         raise ValueError('Anchor is not a verified first-attempt Pages publication')
+    if proof.get('pinned_public_only') is True:
+        if public_recovery_checkpoint is None or retained_archive is not None:
+            raise ValueError('Reviewed public-only recovery checkpoint required')
+        from scripts.recover_pinned_public_snapshot import restore_pinned_public
+        return restore_pinned_public(run,output,public_recovery_checkpoint)
     payload=get('/actions/runs/'+str(anchor)+'/artifacts?per_page=100')
     if (not isinstance(payload,dict) or type(payload.get('total_count')) is not int
         or not isinstance(payload.get('artifacts'),list) or payload['total_count']!=len(payload['artifacts'])):

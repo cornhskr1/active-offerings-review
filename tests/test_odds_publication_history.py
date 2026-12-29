@@ -187,6 +187,17 @@ class PublicationHistoryTests(unittest.TestCase):
             with self.subTest(damage=damage),self.assertRaises(ValueError):
                 self.resume_main(runs=[older,self.anchor,self.failure],jobs=jobs)
 
+    def test_metadata_refresh_of_older_run_can_only_restore_reviewed_checkpoint(self):
+        newest=dict(self.anchor,run_started_at='2026-11-21T17:36:00Z',updated_at='2026-11-21T17:39:00Z')
+        historical=dict(self.anchor,id=8,run_number=8,run_started_at='2026-09-30T13:48:15Z',updated_at='2026-12-29T13:48:58Z')
+        cp={'repository':safety.REPOSITORY,'anchor_run_id':9,'anchor_head_sha':'a'*40,'skip_provider_collection':True}
+        self.assertEqual(safety.reviewed_pinned_anchor(self.current,[newest,historical],historical,cp,self.jobs),newest)
+        for bad in (dict(cp,anchor_run_id=8),dict(cp,anchor_head_sha='b'*40),dict(cp,skip_provider_collection=False)):
+            self.assertIsNone(safety.reviewed_pinned_anchor(self.current,[newest,historical],historical,bad,self.jobs))
+        self.assertIsNone(safety.reviewed_pinned_anchor(self.current,[newest,dict(historical,run_attempt=2)],historical,cp,self.jobs))
+        self.assertIsNone(safety.reviewed_pinned_anchor(self.current,[newest,historical],historical,cp,lambda _:{}))
+        self.assertIsNone(safety.reviewed_pinned_anchor(self.current,[newest,historical,dict(newest,id=12,run_number=12)],historical,cp,self.jobs))
+
     def test_resume_does_not_clear_automatic_trigger_rerun_or_active_history(self):
         for event,resume,attempt in [('push','true',1),('schedule','true',1),
                 ('workflow_run','true',1),('workflow_dispatch','false',1),('workflow_dispatch','true',2)]:
