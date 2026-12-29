@@ -79,6 +79,18 @@ class PinnedPublicRecoveryTests(unittest.TestCase):
             with patch('scripts.recover_pinned_public_snapshot.restore_pinned_public') as recover,self.assertRaises(ValueError):
                 restore_snapshot(self.f.proof,12345,self.output,get=evidence,get_archive=lambda _:self.fail(),public_recovery_checkpoint=self.checkpoint)
             recover.assert_not_called()
+    def test_metadata_recovery_proof_forces_exact_public_cache_and_skips_archive(self):
+        proof=dict(self.f.proof,pinned_public_only=True)
+        def evidence(path):
+            if '/artifacts' in path:self.fail('Public-only recovery cannot access artifacts')
+            return self.f.get_public(path)
+        with patch('scripts.recover_pinned_public_snapshot.restore_pinned_public',return_value=({'pinned_public_recovery':True},self.f.odds)) as recover:
+            result=restore_snapshot(proof,12345,self.output,get=evidence,get_archive=lambda _:self.fail(),public_recovery_checkpoint=self.checkpoint)
+            self.assertTrue(result[0]['pinned_public_recovery']);recover.assert_called_once()
+        for bad in (dict(proof,pinned_public_only=False),dict(proof,pinned_public_only=1),dict(proof,pinned_public_only='true')):
+            with self.assertRaises(ValueError):restore_snapshot(bad,12345,self.output,get=evidence,get_archive=lambda _:self.fail(),public_recovery_checkpoint=self.checkpoint)
+        with self.assertRaises(ValueError):restore_snapshot(proof,12345,self.output,get=evidence,get_archive=lambda _:self.fail())
+
     def test_workflow_skip_and_retention_contract(self):
         raw=(pathlib.Path(__file__).resolve().parents[1]/'.github/workflows/deploy-pages.yml').read_text()
         self.assertIn("if: steps.stage.outputs.recovered != 'true'",raw)

@@ -233,6 +233,22 @@ def proved_precollection_failures(runs,get_jobs):
        or skipped_before_job_start(run,payload)):result.add(run['id'])
  return result
 
+def reviewed_pinned_anchor(current, anchors, latest, checkpoint, get_jobs):
+ # A retention/metadata update on an old successful run can advance updated_at
+ # without republishing anything. Recovery is permitted only for the exact
+ # reviewed live checkpoint, and the staging consumer MUST skip collection.
+ if not isinstance(checkpoint,dict) or checkpoint.get('repository')!=REPOSITORY or checkpoint.get('skip_provider_collection') is not True:
+  return None
+ if not anchors or any(r.get('run_attempt')!=1 for r in anchors):return None
+ candidate=max(anchors,key=lambda r:r['run_number'])
+ if (candidate['id']!=checkpoint.get('anchor_run_id') or candidate.get('head_sha')!=checkpoint.get('anchor_head_sha')
+     or not latest or latest['run_number']>=candidate['run_number'] or candidate['run_number']>=current['run_number']):return None
+ try:
+  if not datetime.fromisoformat(latest['run_started_at'].replace('Z','+00:00'))<datetime.fromisoformat(candidate['run_started_at'].replace('Z','+00:00')):return None
+ except (KeyError,TypeError,ValueError,AttributeError):return None
+ if not successful_publication(candidate,get_jobs(candidate['id'])):return None
+ return candidate
+
 def main():
  if os.environ.get('GITHUB_REPOSITORY')!=REPOSITORY:raise ValueError('Repository mismatch')
  token=os.environ.get('GH_TOKEN','')
@@ -266,10 +282,20 @@ def main():
  # the exact latest successful publication and its pinned first-attempt jobs.
  anchors=[r for r in runs if r.get('status')=='completed' and r.get('conclusion')=='success']
  anchor=max(anchors,key=lambda r:datetime.fromisoformat(r['updated_at'].replace('Z','+00:00'))) if anchors else None
- if not anchor or not successful_publication(anchor,get('/actions/runs/'+str(anchor['id'])+'/attempts/1/jobs?per_page=100')):
-  raise ValueError('Verified publication anchor required before restoration')
  from pathlib import Path
- Path(os.environ['RUNNER_TEMP'],'odds-recovery-proof.json').write_text(json.dumps({'repository':REPOSITORY,'current_run_id':int(run_id),'anchor_run_id':anchor['id']}))
+ pinned_only=False
+ get_jobs=lambda n:get('/actions/runs/'+str(n)+'/attempts/1/jobs?per_page=100')
+ if not anchor or not successful_publication(anchor,get_jobs(anchor['id'])):
+  # No automatic fallback. The manually reviewed, immutable checkpoint is
+  # validated against live bytes again by restore_pinned_public before staging.
+  if not resume or not anchor:raise ValueError('Verified publication anchor required before restoration')
+  checkpoint=json.loads((Path(__file__).resolve().parents[1]/'migration/activation/pages-public-recovery-20261115.json').read_text())
+  anchor=reviewed_pinned_anchor(current,anchors,anchor,checkpoint,get_jobs)
+  if not anchor:raise ValueError('Verified publication anchor required before restoration')
+  pinned_only=True
+ proof={'repository':REPOSITORY,'current_run_id':int(run_id),'anchor_run_id':anchor['id']}
+ if pinned_only:proof['pinned_public_only']=True
+ Path(os.environ['RUNNER_TEMP'],'odds-recovery-proof.json').write_text(json.dumps(proof))
 if __name__=='__main__':
  try:main()
  except Exception:
