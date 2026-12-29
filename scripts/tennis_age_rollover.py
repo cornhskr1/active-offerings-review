@@ -25,12 +25,36 @@ def contains_hold(value):
     return isinstance(value, list) and any(contains_hold(v) for v in value)
 
 
-def generated_on(document, day):
+def generated_stamp(document):
     try:
         stamp = datetime.fromisoformat(document['generated_at'].replace('Z', '+00:00'))
-        return stamp.tzinfo is not None and stamp.astimezone(CT).date() == day
+        return stamp if stamp.tzinfo is not None else None
     except (KeyError, TypeError, ValueError, AttributeError):
-        return False
+        return None
+
+
+def generated_on(document, day):
+    stamp = generated_stamp(document)
+    return stamp is not None and stamp.astimezone(CT).date() == day
+
+
+def historical_projection_day(previous, current, now):
+    """Prove both projections were generated together after the prior release.
+
+    A delayed publication may retain a valid earlier age-out. Evaluate age on
+    the actual generation day, never on the later publication day; keep both
+    original observation clocks and all held/durable evidence unchanged.
+    """
+    old_stamps = [generated_stamp(previous.get(path)) for path in PROJECTIONS]
+    new_stamps = [generated_stamp(current.get(path)) for path in PROJECTIONS]
+    if any(stamp is None for stamp in old_stamps + new_stamps):
+        return None
+    if new_stamps[0] != new_stamps[1] or old_stamps[0] != old_stamps[1]:
+        return None
+    old_stamp, new_stamp = old_stamps[0], new_stamps[0]
+    if not old_stamp < new_stamp <= now:
+        return None
+    return new_stamp.astimezone(CT).date()
 
 
 def reviewed_adult(record, day):
@@ -69,7 +93,9 @@ def retention_baselines(previous, current, now):
     retained_records(old_records, records, durable=True)
     day = now.astimezone(CT).date()
     if not generated_on(registry, day):
-        return previous
+        day = historical_projection_day(previous, current, now)
+        if day is None:
+            return previous
     indexed = {}
     for record in records:
         indexed.setdefault(identity(record), []).append(record)
