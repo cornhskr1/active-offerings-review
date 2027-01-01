@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2027-01-01",
   "description": "Research checkpoint for the accelerated season-verification pass. Entries record reviewed results only; absence does not imply that a record cannot be confirmed. Season evidence does not establish wagering eligibility or refresh event feeds.",
   "baseline_commit": "b42282744cdc9f08bd864d9bc6774f24f734ad5f",
   "baseline_dated_records": 317,
@@ -21,10 +21,10 @@
     "reviewed_count": 735,
     "pending_count": 1,
     "canonical_key_sha256": "0632273fc62a11e98850a56c1651dbb27e6b72e06c67dab099abeea3e46aad13",
-    "reconciled_at": "2026-12-25",
+    "reconciled_at": "2027-01-01",
     "status_counts": {
-      "awaiting-published-dates": 237,
-      "verified-complete": 339,
+      "awaiting-published-dates": 235,
+      "verified-complete": 341,
       "manual-verification-needed": 45,
       "source-access-held": 48,
       "not-scheduled": 10,
@@ -34,7 +34,7 @@
       "not-yet-reviewed": 1
     },
     "first_pass_complete": false,
-    "meaning": "735 reviewed identities; WTA 125 season review pending. December 25 follow-up completes 12 windows, verifies four partial boundaries and records one unresolved championship revision.",
+    "meaning": "735 reviewed identities; WTA 125 season review pending. January 1 follow-up completes the SHL 2026/27 and PREM Rugby Cup 2026/27 windows; all other gaps remain as recorded.",
     "saved_source_presentation": {
       "as_of": "2026-11-16",
       "dated": 327,
@@ -47,8 +47,8 @@
       "first-time-unresolved": 79
     },
     "triggered_rechecks": 0,
-    "latest_follow_up_commit_base": "0f285b62b14866c9744f341f89a2e00511e58a56",
-    "post_first_pass_triggered_rechecks": 40
+    "latest_follow_up_commit_base": "154274a997b6d570df5d8806e0f771b516f4ef2c",
+    "post_first_pass_triggered_rechecks": 42
   },
   "records": [
     {
@@ -5684,26 +5684,51 @@
       "sport": "Ice Hockey",
       "country": "Sweden",
       "catalog_event": "Swedish Hockey League (SHL)",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
-      "evidence_verified_at": "2026-11-06",
-      "official_url": "https://english.shl.se/article/8swateo-403dd/view",
+      "status": "verified-complete",
+      "reviewed_at": "2027-01-01",
+      "evidence_verified_at": "2027-01-01",
+      "official_url": "https://www.shl.se/sa-spelas-sm-slutspelet",
       "evidence_urls": [
         "https://english.shl.se/article/8swateo-403dd/view",
-        "https://english.shl.se/game-schedule"
+        "https://english.shl.se/game-schedule",
+        "https://www.shl.se/sa-spelas-sm-slutspelet",
+        "https://english.shl.se/article/83gato1-403dd/view"
       ],
-      "finding": "The May 12 official 2026/27 schedule release establishes September 19 opening and March 16, 2027 final regular-season round. It says qualifying and playoff fixtures will be added to subscribed calendars; it does not establish the championship final date. March 16 is retained only as regular-season end and the generic May 31 full endpoint is removed.",
-      "progress_kind": "first-time-unresolved",
+      "finding": "SHL's current Swedish playoff schedule explicitly labels SPELDATUM SLUTSPEL 2027 and lists the best-of-seven championship final from April 24 through possible Final 7 on May 8, 2027. Retain the September 19, 2026 opener and March 16 regular-season end separately. The November 10 English announcement links directly to this schedule and its key dates agree, but its later paragraph copies 2025/26 dates (Thursday April 23 and Wednesday May 6); that explicitly prior-season paragraph is stale and is not 2026/27 evidence. The current edition-specific numbered schedule establishes the latest possible championship date; no fixture-adapter coverage is implied.",
+      "progress_kind": "triggered-recheck",
       "season_edition": "2026/27 SHL",
       "gender_division": "Senior men’s top-division professional ice hockey",
       "season_start_date": "2026-09-19",
-      "season_end_date": null,
-      "endpoint_type": "full playoff final/last possible deciding game unverified",
-      "missing_fact": "Exact full 2026/27 playoff final or last possible deciding game.",
-      "next_action": "Recheck only for an identifiable official revision of this edition.",
+      "season_end_date": "2027-05-08",
+      "endpoint_type": "last-possible-final-game-7",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no next-edition rollover.",
       "revisit_trigger": "Identifiable new official edition-specific schedule/revision, or new user-supplied official evidence.",
       "regular_season_end_date": "2027-03-16",
-      "publication_date": "2026-05-12"
+      "verification_history": [
+        {
+          "date": "2027-01-01",
+          "base_commit": "154274a997b6d570df5d8806e0f771b516f4ef2c",
+          "status": "awaiting-published-dates",
+          "season_edition": "2026/27 SHL",
+          "season_start_date": "2026-09-19",
+          "season_end_date": null,
+          "endpoint_type": "full playoff final/last possible deciding game unverified",
+          "official_url": "https://english.shl.se/article/8swateo-403dd/view",
+          "finding": "The May 12 official 2026/27 schedule release establishes September 19 opening and March 16, 2027 final regular-season round. It says qualifying and playoff fixtures will be added to subscribed calendars; it does not establish the championship final date. March 16 is retained only as regular-season end and the generic May 31 full endpoint is removed.",
+          "missing_fact": "Exact full 2026/27 playoff final or last possible deciding game.",
+          "publication_date": "2026-05-12"
+        }
+      ],
+      "evidence_reconciliation": {
+        "status": "reconciled-stale-prior-season-paragraph",
+        "current_edition_final_game_7": "2027-05-08",
+        "stale_paragraph_edition": "2025/26",
+        "stale_paragraph_final_game_7": "2026-05-06",
+        "basis": "The league English announcement links the current Swedish 2027 numbered schedule; its conflicting narrative explicitly names 2025/26 and uses 2026 weekdays. Exclude that stale paragraph rather than treating it as a competing 2027 schedule."
+      },
+      "opening_publication_date": "2026-05-12",
+      "supporting_announcement_publication_date": "2026-11-10"
     },
     {
       "key": "hockey-ch-national-league",
@@ -7273,25 +7298,40 @@
       "sport": "Rugby",
       "country": "England",
       "catalog_event": "Premiership Rugby Cup | Men",
-      "status": "awaiting-published-dates",
-      "reviewed_at": "2026-11-06",
-      "evidence_verified_at": "2026-11-06",
-      "official_url": "https://www.premrugby.com/content/prem-rugby-cup-2026-27-fixtures-revealed",
+      "status": "verified-complete",
+      "reviewed_at": "2027-01-01",
+      "evidence_verified_at": "2027-01-01",
+      "official_url": "https://www.premrugby.com/content/broadcast-schedule-confirmed-for-prem-rugby-cup",
       "evidence_urls": [
         "https://www.premrugby.com/content/prem-rugby-cup-2026-27-fixtures-revealed",
-        "https://www.premrugby.com/fixtures-results?competition=prem-rugby-cup"
+        "https://www.premrugby.com/fixtures-results?competition=prem-rugby-cup",
+        "https://www.premrugby.com/content/broadcast-schedule-confirmed-for-prem-rugby-cup"
       ],
-      "finding": "Indexed league-owned edition announcement identifies opening pool games on September 5, 2026 and the final only as the weekend March 13–15 in the 2026/27 cycle. Direct page exposes a news shell. Preserve that full announced weekend as partial context, not March 15 as a verified final. The Gallagher PREM league final is a different competition. Existing exact Cup competition/season feed assignment remains unchanged.",
-      "progress_kind": "first-time-unresolved",
+      "finding": "PREM Rugby's official broadcast-schedule publication identifies the current Cup cycle by its January 2027 resumption and explicitly schedules the single-match final for Sunday March 14 at 15:00. The article body was read from the full official page's embedded content (HTTP 200), rather than relying on a search snippet or the stripped page shell. This selects the exact final day from the earlier March 13–15 weekend. Retain the September 5, 2026 pool-stage opener; the Gallagher PREM league final is a separate competition and existing competition/season fixture-adapter assignments remain unchanged.",
+      "progress_kind": "triggered-recheck",
       "season_edition": "2026/27 PREM Rugby Cup",
       "gender_division": "Senior men’s English domestic rugby union cup",
       "season_start_date": "2026-09-05",
-      "season_end_date": null,
-      "endpoint_type": "exact cup final day unconfirmed",
-      "missing_fact": "Exact day of the 2026/27 PREM Rugby Cup final within the announced weekend.",
-      "next_action": "Await an identifiable league Cup final-date announcement or numbered final fixture; no repeat check of the unchanged weekend notice.",
+      "season_end_date": "2027-03-14",
+      "endpoint_type": "scheduled-single-match-cup-final",
+      "missing_fact": null,
+      "next_action": "Monitor identifiable material official revisions; no next-edition rollover.",
       "revisit_trigger": "Identifiable new official edition-specific schedule/revision, or new user-supplied official evidence.",
-      "final_weekend_context": "2027-03-13 to 2027-03-15"
+      "final_weekend_context": "2027-03-13 to 2027-03-15",
+      "verification_history": [
+        {
+          "date": "2027-01-01",
+          "base_commit": "154274a997b6d570df5d8806e0f771b516f4ef2c",
+          "status": "awaiting-published-dates",
+          "season_edition": "2026/27 PREM Rugby Cup",
+          "season_start_date": "2026-09-05",
+          "season_end_date": null,
+          "endpoint_type": "exact cup final day unconfirmed",
+          "official_url": "https://www.premrugby.com/content/prem-rugby-cup-2026-27-fixtures-revealed",
+          "finding": "Indexed league-owned edition announcement identifies opening pool games on September 5, 2026 and the final only as the weekend March 13–15 in the 2026/27 cycle. Direct page exposes a news shell. Preserve that full announced weekend as partial context, not March 15 as a verified final. The Gallagher PREM league final is a different competition. Existing exact Cup competition/season feed assignment remains unchanged.",
+          "missing_fact": "Exact day of the 2026/27 PREM Rugby Cup final within the announced weekend."
+        }
+      ]
     },
     {
       "key": "rugby-eng-rfu-championship",
@@ -22400,6 +22440,17 @@
       "partial_boundaries_verified": 4,
       "material_revisions_held": 1,
       "result": "Apply the December 25 official-date alert. Keep Chile relegation, Liga MX Femenil opener and both Superliga championship endpoints unresolved. Withdraw Costa Rica’s old conditional endpoint pending UNAFUT corroboration. Preserve competition identities, source adapters, publisher and age safeguards."
+    },
+    {
+      "date": "2027-01-01",
+      "base_commit": "154274a997b6d570df5d8806e0f771b516f4ef2c",
+      "keys": [
+        "hockey-se-shl",
+        "rugby-eng-premiership-cup"
+      ],
+      "full_calendars_completed": 2,
+      "partial_boundaries_verified": 0,
+      "result": "Apply January 1 official-date alert: SHL possible championship Game 7 May 8 and PREM Rugby Cup final March 14. Explicitly reconcile stale 2025/26 SHL English prose against its linked 2027 numbered schedule. Preserve competition identities, approvals, restrictions and fixture adapters."
     }
   ]
 }
